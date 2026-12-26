@@ -1,0 +1,4431 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Sai Krupa Pure Veg | Authentic Pure Vegetarian Dining & Hospitality</title>
+  <meta name="description" content="Experience authentic pure vegetarian cuisine at Hotel Sai Krupa Pure Veg. Family dining, Maharashtrian & North Indian delicacies, South Indian specials, and traditional Thalis." />
+  <meta name="keywords" content="Hotel Sai Krupa Pure Veg, Pure Veg Restaurant, Family Dining, Maharashtrian Thali, South Indian Food, Vegetarian Hospitality" />
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="shortcut icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/favicon.png">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter & Playfair Display for traditional-meets-modern elegance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              50: '#FDFBF7',
+              100: '#FAF5EB',
+              200: '#F3E8D2',
+            },
+            saffron: {
+              400: '#F59E0B',
+              500: '#E67E22',
+              600: '#D35400',
+              700: '#B04100',
+            },
+            forest: {
+              600: '#1B5E20',
+              700: '#144718',
+              800: '#0D3311',
+            },
+            spice: {
+              900: '#2C1810',
+              800: '#3E2318',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom subtle scrollbar and utility polish */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF5EB;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D35400;
+      border-radius: 9999px;
+    }
+    .veg-badge-icon {
+      width: 18px;
+      height: 18px;
+      border: 2px solid #1B5E20;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+    .veg-badge-icon::after {
+      content: '';
+      width: 8px;
+      height: 8px;
+      background-color: #1B5E20;
+      border-radius: 9999px;
+    }
+    .hero-pattern {
+      background-image: radial-gradient(rgba(230, 126, 34, 0.12) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-cream-50 text-spice-900 font-sans antialiased selection:bg-saffron-500 selection:text-white overflow-x-hidden">
+
+  <!-- =====================================================================
+       MODULE 1: STICKY NAVIGATION BAR
+       Includes Logo, Section Links, Future Lodging Module Trigger, & WhatsApp CTA
+       ===================================================================== -->
+  <header id="navbar" class="sticky top-0 z-40 bg-cream-50/95 backdrop-blur-md border-b border-cream-200 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <img src="assets/icons/favicon.png" alt="Hotel Sai Krupa Pure Veg logo" class="w-11 h-11 rounded-xl object-cover object-center shadow-md group-hover:scale-105 transition-transform">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-serif font-bold text-lg sm:text-xl text-spice-900 tracking-tight leading-none">Hotel Sai Krupa</span>
+              <span class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-forest-600/10 text-forest-700 border border-forest-600/20">
+                <span class="w-2 h-2 rounded-full bg-forest-600"></span> PURE VEG
+              </span>
+            </div>
+            <p class="text-xs text-stone-500 mt-0.5 font-medium">Authentic Vegetarian Dining</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-stone-700">
+          <a href="#home" class="hover:text-saffron-600 transition-colors py-2">Home</a>
+          <a href="#about" class="hover:text-saffron-600 transition-colors py-2">About</a>
+          <a href="#menu" class="hover:text-saffron-600 transition-colors py-2">Menu</a>
+          <a href="#gallery" class="hover:text-saffron-600 transition-colors py-2">Gallery</a>
+          <a href="#reviews" class="hover:text-saffron-600 transition-colors py-2">Reviews</a>
+          <a href="#contact" class="hover:text-saffron-600 transition-colors py-2">Contact</a>
+          
+          <!-- Future Expansion Coming Soon Badge -->
+          <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-cream-200/70 text-spice-800 text-xs font-semibold border border-saffron-500/30" aria-label="Lodging coming soon">
+            <i data-lucide="bed-double" class="w-3.5 h-3.5 text-saffron-600"></i>
+            <span>Lodging</span>
+            <span class="px-1.5 py-0.2 bg-saffron-600 text-white text-[10px] rounded-full uppercase tracking-wider">Soon</span>
+          </div>
+        </nav>
+
+        <!-- Action Buttons & Mobile Menu Trigger -->
+        <div class="flex items-center gap-3">
+          <button onclick="openWhatsAppChat('Hello Hotel Sai Krupa Pure Veg! I would like to enquire about table booking / food order.')" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-forest-600 hover:bg-forest-700 text-white text-sm font-semibold shadow-sm hover:shadow transition-all">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Order / Enquire</span>
+          </button>
+
+          <!-- Mobile Drawer Button -->
+          <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-spice-900 transition-colors">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Responsive Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cream-50 border-b border-cream-200 px-4 pt-2 pb-6 space-y-2 shadow-xl">
+      <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl hover:bg-cream-100 font-medium text-spice-900">Home</a>
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl hover:bg-cream-100 font-medium text-spice-900">About Us</a>
+      <a href="#menu" class="mobile-nav-link block px-4 py-3 rounded-xl hover:bg-cream-100 font-medium text-spice-900">Food Menu</a>
+      <a href="#gallery" class="mobile-nav-link block px-4 py-3 rounded-xl hover:bg-cream-100 font-medium text-spice-900">Photo Gallery</a>
+      <a href="#reviews" class="mobile-nav-link block px-4 py-3 rounded-xl hover:bg-cream-100 font-medium text-spice-900">Customer Reviews</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl hover:bg-cream-100 font-medium text-spice-900">Contact & Location</a>
+      
+      <div class="pt-2 border-t border-cream-200 flex flex-col gap-2.5">
+        <div class="w-full flex items-center justify-between px-4 py-3 rounded-xl bg-cream-100 text-spice-900 font-semibold text-sm" aria-label="Lodging coming soon">
+          <span class="flex items-center gap-2"><i data-lucide="bed-double" class="w-4 h-4 text-saffron-600"></i> Lodging & Residency</span>
+          <span class="px-2 py-0.5 bg-saffron-600 text-white text-xs rounded-full">Coming Soon</span>
+        </div>
+        <button onclick="openWhatsAppChat('Hello Hotel Sai Krupa Pure Veg! I would like to place an enquiry.')" class="w-full flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-forest-600 text-white font-semibold text-sm shadow">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Chat on WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MODULE 2: HERO SECTION
+       Authentic Indian Culinary Banner, Tagline, Quick CTAs & Highlights
+       ===================================================================== -->
+  <section id="home" class="relative overflow-hidden hero-pattern pt-10 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Content Column -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-600/10 border border-forest-600/25 text-forest-700 text-xs sm:text-sm font-semibold">
+            <span class="veg-badge-icon"></span>
+            <span>100% Pure Vegetarian Kitchen • Tradition of Taste</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-spice-900 leading-[1.15]">
+            Authentic Pure Vegetarian <span class="text-saffron-600 italic">Dining & Hospitality</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-stone-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Welcome to <strong>Hotel Sai Krupa Pure Veg</strong> — where warm Indian hospitality meets farm-fresh ingredients, time-honored recipes, and wholesome family meals crafted with devotion.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-saffron-600 hover:bg-saffron-700 text-white font-semibold text-base shadow-lg shadow-saffron-600/25 transition-all">
+              <i data-lucide="utensils" class="w-5 h-5"></i>
+              <span>Explore Our Menu</span>
+            </a>
+            <a href="https://maps.google.com/maps?cid=1495215016860760537" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white hover:bg-cream-100 text-spice-900 border border-cream-200 font-semibold text-base shadow-sm transition-all">
+              <i data-lucide="navigation" class="w-5 h-5 text-saffron-600"></i>
+              <span>Get Directions</span>
+            </a>
+          </div>
+
+          <!-- Key Hospitality Highlights -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-cream-200 max-w-xl mx-auto lg:mx-0">
+            <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2.5">
+              <div class="w-10 h-10 rounded-xl bg-forest-600/10 text-forest-700 flex items-center justify-center shrink-0">
+                <i data-lucide="leaf" class="w-5 h-5"></i>
+              </div>
+              <div class="text-center sm:text-left">
+                <p class="font-bold text-sm text-spice-900">100% Pure Veg</p>
+                <p class="text-xs text-stone-500">Dedicated Kitchen</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2.5">
+              <div class="w-10 h-10 rounded-xl bg-saffron-500/15 text-saffron-700 flex items-center justify-center shrink-0">
+                <i data-lucide="users" class="w-5 h-5"></i>
+              </div>
+              <div class="text-center sm:text-left">
+                <p class="font-bold text-sm text-spice-900">Family Dining</p>
+                <p class="text-xs text-stone-500">Spacious & Warm</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2.5">
+              <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-700 flex items-center justify-center shrink-0">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <div class="text-center sm:text-left">
+                <p class="font-bold text-sm text-spice-900">Hygienic Prep</p>
+                <p class="text-xs text-stone-500">Fresh Daily Spices</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase Card -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-cream-200 aspect-[4/3] sm:aspect-[16/11] lg:aspect-[4/4]">
+            <img 
+              src="assets/images/home-vegetarian-spread.png"
+              alt="Authentic Indian Pure Vegetarian Thali at Hotel Sai Krupa" 
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-spice-900/75 via-transparent to-transparent"></div>
+            
+            <!-- Floating Rating Pill -->
+            <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-sm px-3.5 py-2 rounded-2xl shadow-lg flex items-center gap-2">
+              <div class="flex text-amber-400">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <span class="font-bold text-sm text-spice-900">4.6</span>
+              <span class="text-xs text-stone-500">(Google)</span>
+            </div>
+
+            <!-- Bottom Dish Caption -->
+            <div class="absolute bottom-5 left-5 right-5 text-white">
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-saffron-600 text-xs font-semibold mb-1.5">House Signature</span>
+              <h3 class="font-serif text-xl font-bold">Sai Krupa Special Paneer Platter</h3>
+              <p class="text-xs text-cream-100/90 mt-0.5">Premium paneer tikka platter with smoky grilled paneer, colorful bell peppers, fresh onions, mint chutney, aromatic basmati rice & lemon wedges</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div id="menu-photo-modal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeMenuPhotos()">
+    <div class="relative max-w-5xl w-full" onclick="event.stopPropagation()">
+      <button onclick="closeMenuPhotos()" aria-label="Close Menu Photos" class="absolute -top-12 right-0 z-10 w-10 h-10 rounded-full bg-white/15 hover:bg-saffron-600 text-white flex items-center justify-center transition-colors">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <img id="menu-photo-image" src="assets/images/menu/menu-1.jpg" alt="Hotel Sai Krupa menu page" class="w-full max-h-[82vh] object-contain rounded-xl bg-black" />
+      <button onclick="changeMenuPhoto(-1)" aria-label="Previous menu page" class="absolute left-2 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/65 hover:bg-saffron-600 text-white flex items-center justify-center">
+        <i data-lucide="chevron-left" class="w-6 h-6"></i>
+      </button>
+      <button onclick="changeMenuPhoto(1)" aria-label="Next menu page" class="absolute right-2 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/65 hover:bg-saffron-600 text-white flex items-center justify-center">
+        <i data-lucide="chevron-right" class="w-6 h-6"></i>
+      </button>
+      <p id="menu-photo-count" class="text-center text-white text-sm mt-3">1 / 18</p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODULE 3: ABOUT US SECTION
+       Story, Pure Vegetarian Commitment, Quality & Family Ambiance
+       ===================================================================== -->
+  <section id="about" class="py-16 sm:py-24 bg-white border-y border-cream-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Image Collage -->
+        <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+          <div class="space-y-4">
+            <img 
+              src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80" 
+              onerror="this.src='https://placehold.co/600x700/FAF5EB/2C1810?text=Fresh+Paneer+Delicacies'"
+              alt="Fresh Paneer Curry" 
+              class="rounded-2xl shadow-md w-full h-56 sm:h-64 object-cover"
+            />
+            <div class="p-5 rounded-2xl bg-cream-100 border border-cream-200">
+              <p class="font-serif text-3xl font-bold text-saffron-600">100%</p>
+              <p class="font-semibold text-spice-900 text-sm mt-1">Pure Vegetarian & Satvik Options</p>
+              <p class="text-xs text-stone-600 mt-1">Strict adherence to pure vegetarian cooking standards.</p>
+            </div>
+          </div>
+          <div class="space-y-4 pt-6">
+            <div class="p-5 rounded-2xl bg-forest-600 text-white shadow-md">
+              <i data-lucide="heart-handshake" class="w-7 h-7 text-amber-300 mb-2"></i>
+              <p class="font-serif text-lg font-bold">Atithi Devo Bhava</p>
+              <p class="text-xs text-cream-100/90 mt-1">Serving travelers, pilgrims, and local families with warmth and respect.</p>
+            </div>
+            <img 
+              src="assets/images/about-interior.jpg"
+              alt="Hotel Sai Krupa family dining interior" 
+              class="rounded-2xl shadow-md w-full h-56 sm:h-64 object-cover"
+            />
+          </div>
+        </div>
+
+        <!-- Story & Pillars -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 text-saffron-600 font-semibold text-sm uppercase tracking-wider">
+            <span class="w-8 h-0.5 bg-saffron-600"></span>
+            <span>Our Story & Heritage</span>
+          </div>
+
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-spice-900 leading-tight">
+            Wholesome Flavors Rooted in Indian Culinary Tradition
+          </h2>
+
+          <p class="text-stone-600 leading-relaxed">
+            At <strong>Hotel Sai Krupa Pure Veg</strong>, we believe great food brings families together. Founded with a vision to offer clean, delicious, and dependable pure vegetarian dining, our kitchen blends authentic Maharashtrian flavors, rich North Indian curries, and crisp South Indian favorites under one roof.
+          </p>
+
+          <p class="text-stone-600 leading-relaxed">
+            Every dish is prepared fresh to order using hand-picked vegetables, pure dairy products, and aromatic ground spices—ensuring both home-style comfort and restaurant-grade finesse.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="flex items-start gap-3 p-3.5 rounded-xl bg-cream-50 border border-cream-200">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-forest-600 shrink-0 mt-0.5"></i>
+              <div>
+                <h4 class="font-bold text-sm text-spice-900">Farm-Fresh Ingredients</h4>
+                <p class="text-xs text-stone-500 mt-0.5">Locally sourced vegetables & pure ghee preparations.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 p-3.5 rounded-xl bg-cream-50 border border-cream-200">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-forest-600 shrink-0 mt-0.5"></i>
+              <div>
+                <h4 class="font-bold text-sm text-spice-900">Honest & Transparent Pricing</h4>
+                <p class="text-xs text-stone-500 mt-0.5">Generous portions at fair, family-friendly rates.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 p-3.5 rounded-xl bg-cream-50 border border-cream-200">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-forest-600 shrink-0 mt-0.5"></i>
+              <div>
+                <h4 class="font-bold text-sm text-spice-900">Quick Takeaway & Parcels</h4>
+                <p class="text-xs text-stone-500 mt-0.5">Spill-proof hygienic packaging for highway & home orders.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 p-3.5 rounded-xl bg-cream-50 border border-cream-200">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-forest-600 shrink-0 mt-0.5"></i>
+              <div>
+                <h4 class="font-bold text-sm text-spice-900">Ample Parking & Access</h4>
+                <p class="text-xs text-stone-500 mt-0.5">Convenient location for families and group travelers.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       MODULE 4: INTERACTIVE FOOD MENU
+       Category Filter Tabs, Live Search, INR Pricing, & WhatsApp Quick Enquire
+       ===================================================================== -->
+  <section id="menu" class="py-16 sm:py-24 bg-cream-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-saffron-500/15 text-saffron-700 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="book-open" class="w-3.5 h-3.5"></i> Pure Veg Menu
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-spice-900">Explore Our Culinary Specialties</h2>
+        <p class="text-stone-600 text-sm sm:text-base">Filter by category or search for your favorite dish. Click "Quick Enquire" to order or ask about availability via WhatsApp.</p>
+        <div class="pt-2">
+          <button type="button" onclick="openMenuPhotos()" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-spice-900 hover:bg-spice-800 text-white text-sm font-semibold shadow-sm transition-all">
+            <i data-lucide="images" class="w-4 h-4"></i>
+            <span>View Menu Photos</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Search & Category Filter Controls -->
+      <div class="space-y-6 mb-10">
+        <!-- Search Input -->
+        <div class="max-w-md mx-auto relative">
+          <i data-lucide="search" class="w-5 h-5 text-stone-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
+          <input 
+            type="text" 
+            id="menu-search" 
+            placeholder="Search dishes (e.g. Paneer, Dosa, Thali, Misal)..." 
+            class="w-full pl-12 pr-4 py-3.5 rounded-2xl bg-white border border-cream-200 focus:outline-none focus:ring-2 focus:ring-saffron-500 text-sm text-spice-900 shadow-sm"
+          />
+        </div>
+
+        <!-- Category Tabs -->
+        <div id="menu-categories" class="flex items-center gap-2 overflow-x-auto pb-2 px-1 snap-x sm:flex-wrap sm:justify-center sm:overflow-visible">
+          <!-- Populated dynamically via JS for modular extensibility -->
+        </div>
+      </div>
+
+      <!-- Dish Cards Grid -->
+      <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+      <div id="menu-see-all-wrap" class="mt-8 text-center">
+        <button id="menu-see-all" type="button" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-sm font-semibold shadow-sm transition-all">See All Items</button>
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="menu-empty" class="hidden text-center py-12 bg-white rounded-3xl border border-cream-200">
+        <i data-lucide="utensils-crossed" class="w-10 h-10 text-stone-400 mx-auto mb-3"></i>
+        <h3 class="font-bold text-lg text-spice-900">No matching dishes found</h3>
+        <p class="text-sm text-stone-500 mt-1">Try clearing your search or selecting "All" categories.</p>
+        <button onclick="resetMenuFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-saffron-600 text-white text-sm font-semibold hover:bg-saffron-700 transition-colors">
+          Show All Dishes
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       MODULE 5: PHOTO GALLERY WITH LIGHTBOX
+       Filterable by All, Food, Interior, Ambiance
+       ===================================================================== -->
+  <section id="gallery" class="py-16 sm:py-24 bg-white border-t border-cream-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-saffron-600 font-semibold text-xs uppercase tracking-wider">Visual Glimpse</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-spice-900 mt-1">Food, Interior, Exterior & Ambiance</h2>
+        </div>
+
+        <!-- Gallery Filter Buttons -->
+        <div id="gallery-filters" class="flex flex-wrap gap-2">
+          <button data-filter="All" class="gallery-filter-btn active px-4 py-2 rounded-xl text-sm font-semibold bg-saffron-600 text-white transition-all">All</button>
+          <button data-filter="Food" class="gallery-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-cream-100 text-spice-900 hover:bg-cream-200 transition-all">Food</button>
+          <button data-filter="Interior" class="gallery-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-cream-100 text-spice-900 hover:bg-cream-200 transition-all">Interior</button>
+          <button data-filter="Exterior" class="gallery-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-cream-100 text-spice-900 hover:bg-cream-200 transition-all">Exterior</button>
+          <button data-filter="Ambiance" class="gallery-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-cream-100 text-spice-900 hover:bg-cream-200 transition-all">Ambiance</button>
+        </div>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated via JS -->
+      </div>
+      <div id="gallery-see-all-wrap" class="mt-8 text-center">
+        <button id="gallery-see-all" type="button" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-sm font-semibold shadow-sm transition-all">See All Photos</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       MODULE 6: CUSTOMER REVIEWS & GOOGLE RATING SUMMARY
+       4.6/5 Google Rating + Curated Guest Reviews + Direct Google Maps Link
+       ===================================================================== -->
+  <section id="reviews" class="py-16 sm:py-24 bg-cream-100/70 border-t border-cream-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left Google Rating Summary Card -->
+        <div class="lg:col-span-4 bg-white p-7 rounded-3xl border border-cream-200 shadow-sm space-y-5">
+          <div class="flex items-center justify-between">
+            <span class="px-3 py-1 rounded-full bg-forest-600/10 text-forest-700 text-xs font-bold">Verified Google Profile</span>
+            <i data-lucide="award" class="w-6 h-6 text-saffron-600"></i>
+          </div>
+
+          <div>
+            <div class="flex items-baseline gap-2">
+              <span class="text-5xl font-bold text-spice-900">4.6</span>
+              <span class="text-lg text-stone-400 font-medium">/ 5.0</span>
+            </div>
+            <div class="flex items-center gap-1 text-amber-400 mt-2">
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star-half" class="w-5 h-5 fill-current"></i>
+            </div>
+            <p class="text-sm text-stone-600 mt-2">Based on 450+ happy diners and family travelers on Google Maps.</p>
+          </div>
+
+          <div class="space-y-2 pt-2 border-t border-cream-200 text-xs text-stone-600">
+            <div class="flex justify-between"><span>Food Quality & Taste</span><span class="font-bold text-spice-900">4.8 / 5</span></div>
+            <div class="flex justify-between"><span>Cleanliness & Hygiene</span><span class="font-bold text-spice-900">4.7 / 5</span></div>
+            <div class="flex justify-between"><span>Family Hospitality</span><span class="font-bold text-spice-900">4.6 / 5</span></div>
+          </div>
+
+          <a href="https://www.google.com/maps/place/Hotel+Sai+Krupa+Pure+Veg/@19.5257367,74.2032849,17z/data=!4m8!3m7!1s0x3bdd0300199f85c1:0x14c01222c6d0b9d9!8m2!3d19.5257367!4d74.2032849!9m1!1b1!16s%2Fg%2F11z_gsb7hn?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-spice-900 hover:bg-spice-800 text-white text-sm font-semibold transition-all shadow-sm">
+            <span>View All Google Reviews</span>
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Selected positive Google reviews -->
+        <div class="lg:col-span-8">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5" aria-label="Recent positive Google reviews">
+            <article class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm flex flex-col justify-between space-y-4">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between">
+                  <div class="flex text-amber-400"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                  <span class="text-xs text-stone-400">5 days ago</span>
+                </div>
+                <p class="text-sm text-stone-700 leading-relaxed">"Excellent food very good service. Santoshi provided very good service."</p>
+              </div>
+              <div class="flex items-center gap-3 pt-3 border-t border-cream-100"><div class="w-9 h-9 rounded-full bg-saffron-500/20 text-saffron-700 font-bold text-sm flex items-center justify-center">PS</div><div><p class="font-bold text-sm text-spice-900">Papan Sarkar</p><p class="text-xs text-stone-500">Google Review</p></div></div>
+            </article>
+            <article class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm flex flex-col justify-between space-y-4">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between">
+                  <div class="flex text-amber-400"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                  <span class="text-xs text-stone-400">6 days ago</span>
+                </div>
+                <p class="text-sm text-stone-700 leading-relaxed">"Best place to enjoy food—great ambiance and humble staff. A place to enjoy with family."</p>
+              </div>
+              <div class="flex items-center gap-3 pt-3 border-t border-cream-100"><div class="w-9 h-9 rounded-full bg-saffron-600/20 text-saffron-800 font-bold text-sm flex items-center justify-center">PS</div><div><p class="font-bold text-sm text-spice-900">Pranav Shinde</p><p class="text-xs text-stone-500">Google Review</p></div></div>
+            </article>
+            <article class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm flex flex-col justify-between space-y-4">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between">
+                  <div class="flex text-amber-400"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                  <span class="text-xs text-stone-400">1 week ago</span>
+                </div>
+                <p class="text-sm text-stone-700 leading-relaxed">"Best quality food. Delicious food, awesome ambiance. Quality of paneer is excellent. Hygiene good."</p>
+              </div>
+              <div class="flex items-center gap-3 pt-3 border-t border-cream-100"><div class="w-9 h-9 rounded-full bg-amber-500/20 text-amber-800 font-bold text-sm flex items-center justify-center">VN</div><div><p class="font-bold text-sm text-spice-900">Vijay Nayar</p><p class="text-xs text-stone-500">Google Review</p></div></div>
+            </article>
+            <article class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm flex flex-col justify-between space-y-4">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between">
+                  <div class="flex text-amber-400"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                  <span class="text-xs text-stone-400">1 week ago</span>
+                </div>
+                <p class="text-sm text-stone-700 leading-relaxed">"Food is awesome and the staff is also good. Feel homely when you visit. Now it's a fixed place for breakfast/lunch/dinner."</p>
+              </div>
+              <div class="flex items-center gap-3 pt-3 border-t border-cream-100"><div class="w-9 h-9 rounded-full bg-forest-600/20 text-forest-700 font-bold text-sm flex items-center justify-center">AS</div><div><p class="font-bold text-sm text-spice-900">Arjun Shewale</p><p class="text-xs text-stone-500">Google Review</p></div></div>
+            </article>
+            <article class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm flex flex-col justify-between space-y-4">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between">
+                  <div class="flex text-amber-400"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                  <span class="text-xs text-stone-400">2 weeks ago</span>
+                </div>
+                <p class="text-sm text-stone-700 leading-relaxed">"Had dinner here, and the food was absolutely delicious! To top it all off, the service was exceptional."</p>
+              </div>
+              <div class="flex items-center gap-3 pt-3 border-t border-cream-100"><div class="w-9 h-9 rounded-full bg-amber-500/20 text-amber-800 font-bold text-sm flex items-center justify-center">HJ</div><div><p class="font-bold text-sm text-spice-900">Harshita Jain</p><p class="text-xs text-stone-500">Google Review</p></div></div>
+            </article>
+            <article class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm flex flex-col justify-between space-y-4">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between">
+                  <div class="flex text-amber-400"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                  <span class="text-xs text-stone-400">3 weeks ago</span>
+                </div>
+                <p class="text-sm text-stone-700 leading-relaxed">"We have visited there for dinner and we experience best and delicious food..must recommend 👍🏻👍🏻"</p>
+              </div>
+              <div class="flex items-center gap-3 pt-3 border-t border-cream-100"><div class="w-9 h-9 rounded-full bg-saffron-500/20 text-saffron-700 font-bold text-sm flex items-center justify-center">PG</div><div><p class="font-bold text-sm text-spice-900">Pankaj Godase</p><p class="text-xs text-stone-500">Google Review</p></div></div>
+            </article>
+          </div>
+          <div class="hidden grid grid-cols-1 md:grid-cols-2 gap-5">
+          
+          <article class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <div class="flex text-amber-400">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <span class="text-xs text-stone-400">2 weeks ago</span>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                "One of the best pure veg family restaurants! We ordered the Sai Krupa Special Thali and Paneer Tikka Masala. Everything tasted fresh, hygienic, and moderately spiced. Staff was very courteous."
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-3 border-t border-cream-100">
+              <div class="w-9 h-9 rounded-full bg-saffron-500/20 text-saffron-700 font-bold text-sm flex items-center justify-center">RK</div>
+              <div>
+                <p class="font-bold text-sm text-spice-900">Rajesh Kulkarni</p>
+                <p class="text-xs text-stone-500">Local Guide • Family Diner</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <div class="flex text-amber-400">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <span class="text-xs text-stone-400">1 month ago</span>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                "Stopped here for breakfast with family. Crisp Masala Dosa, piping hot Medu Vada, and authentic filter coffee. Clean washrooms and quick service even during rush hours."
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-3 border-t border-cream-100">
+              <div class="w-9 h-9 rounded-full bg-forest-600/20 text-forest-700 font-bold text-sm flex items-center justify-center">SP</div>
+              <div>
+                <p class="font-bold text-sm text-spice-900">Snehal Patil</p>
+                <p class="text-xs text-stone-500">Verified Guest</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <div class="flex text-amber-400">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <span class="text-xs text-stone-400">1 month ago</span>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                "Genuine Maharashtrian Pithla Bhakri and Dal Khichdi! Very reasonable pricing and generous portions. Definitely our go-to pure vegetarian spot whenever we travel this route."
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-3 border-t border-cream-100">
+              <div class="w-9 h-9 rounded-full bg-amber-500/20 text-amber-800 font-bold text-sm flex items-center justify-center">AD</div>
+              <div>
+                <p class="font-bold text-sm text-spice-900">Amit Deshmukh</p>
+                <p class="text-xs text-stone-500">Local Guide</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-white p-6 rounded-3xl border border-cream-200 shadow-sm flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <div class="flex text-amber-400">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <span class="text-xs text-stone-400">2 months ago</span>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                "They easily customized Jain food for our elders without onion and garlic, and it was still packed with flavor! Warm hospitality and peaceful family seating."
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-3 border-t border-cream-100">
+              <div class="w-9 h-9 rounded-full bg-saffron-600/20 text-saffron-800 font-bold text-sm flex items-center justify-center">MJ</div>
+              <div>
+                <p class="font-bold text-sm text-spice-900">Meera Joshi</p>
+                <p class="text-xs text-stone-500">Verified Guest</p>
+              </div>
+            </div>
+          </article>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       MODULE 7: FUTURE EXPANSION ARCHITECTURE SHOWCASE BANNER
+       Demonstrates Plug-and-Play Lodging & Residency Module Readiness
+       ===================================================================== -->
+  <section class="py-12 bg-gradient-to-r from-spice-900 via-spice-800 to-spice-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 p-6 sm:p-8 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-sm">
+        <div class="flex items-start sm:items-center gap-4">
+          <div class="w-14 h-14 rounded-2xl bg-saffron-500/20 border border-saffron-400/30 flex items-center justify-center text-saffron-400 shrink-0">
+            <i data-lucide="building-2" class="w-7 h-7"></i>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-saffron-500 text-white text-[11px] font-bold uppercase tracking-wider">Future Expansion Ready</span>
+              
+            </div>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold">Upcoming: Sai Krupa Lodging & Residency</h3>
+            <p class="text-sm text-cream-200/85 mt-1 max-w-2xl">
+              Comfortable AC & Non-AC Deluxe family rooms launching soon. 
+            </p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       MODULE 8: CONTACT, LOCATION, GOOGLE MAPS & SOCIAL INTEGRATION
+       Address, Hours, Phone, Map Embed, Directions & Social Links
+       ===================================================================== -->
+  <section id="contact" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-saffron-600 font-semibold text-xs uppercase tracking-wider">Visit Us Today</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-spice-900 mt-1">Location, Hours & Contact</h2>
+        <p class="text-stone-600 text-sm sm:text-base mt-2">Drop in for a hearty meal with your family or reach out directly on WhatsApp for bulk orders and table reservations.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Left Business Details Card -->
+        <div class="lg:col-span-5 bg-cream-50 p-7 sm:p-8 rounded-3xl border border-cream-200 flex flex-col justify-between space-y-6">
+          <div class="space-y-6">
+            
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-2xl bg-saffron-500/15 text-saffron-600 flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-base text-spice-900">Restaurant Address</h3>
+                <p class="text-sm text-stone-600 mt-1 leading-relaxed">
+                  Hotel Sai Krupa Pure Veg,<br>
+                  G6F3+X5G, Rayatewadi, Maharashtra 422605, India
+                </p>
+                <a href="https://maps.google.com/maps?cid=1495215016860760537" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-saffron-600 hover:text-saffron-700 mt-2">
+                  <span>Open in Google Maps</span>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-2xl bg-forest-600/15 text-forest-700 flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-base text-spice-900">Opening Hours</h3>
+                <p class="text-sm text-stone-600 mt-1">Monday – Sunday (Open All Days)</p>
+                <p class="text-sm font-bold text-forest-700 mt-0.5">7:00 AM – 12:00 AM</p>
+                <p class="text-xs text-stone-500 mt-0.5">Breakfast • Lunch • Snacks • Dinner</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-2xl bg-amber-500/15 text-amber-700 flex items-center justify-center shrink-0">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-base text-spice-900">Phone & Enquiries</h3>
+                <p class="text-sm text-stone-600 mt-1">
+                  <a href="tel:+917780068001" class="hover:text-saffron-600 font-semibold">+91 7780068001</a> 
+                </p>
+                <p class="text-xs text-stone-500 mt-0.5">Available for takeaway & group meal bookings</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Social Media & Direct WhatsApp Bar -->
+          <div class="pt-6 border-t border-cream-200 space-y-4">
+            <p class="text-xs font-bold uppercase tracking-wider text-stone-500">Connect With Us</p>
+            <div class="grid grid-cols-[minmax(0,1fr)_56px_56px] sm:flex sm:flex-wrap items-center gap-3">
+              <button onclick="openWhatsAppChat('Hello Hotel Sai Krupa Pure Veg! I would like to connect with you.')" class="min-w-0 w-full sm:flex-1 inline-flex items-center justify-center gap-2 px-3 sm:px-4 py-3 rounded-xl bg-forest-600 hover:bg-forest-700 text-white text-sm font-semibold transition-all shadow-sm">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span class="truncate">WhatsApp Chat</span>
+              </button>
+
+              <a href="tel:+917780068001" aria-label="Call Hotel Sai Krupa at +91 7780068001" class="w-14 h-14 flex items-center justify-center rounded-2xl bg-white border border-cream-200 hover:border-saffron-500 text-spice-900 hover:text-saffron-600 transition-all shadow-sm">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+              </a>
+
+              <a href="https://www.instagram.com/hotelsaikrupa_pure_veg?bqrl=MTJhOXM4amRpeWRlbA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-14 h-14 flex items-center justify-center rounded-2xl bg-white border border-cream-200 hover:border-saffron-500 text-spice-900 hover:text-saffron-600 transition-all shadow-sm">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="3" rx="5" ry="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </a>
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Google Map Preview & Get Directions -->
+        <div class="lg:col-span-7 flex flex-col rounded-3xl overflow-hidden border border-cream-200 shadow-sm bg-cream-100 min-h-[380px]">
+          <div class="relative flex-1 w-full h-full min-h-[320px]">
+            <!-- Embedded Map Preview -->
+            <iframe 
+              title="Hotel Sai Krupa Pure Veg Location Map"
+              src="https://www.google.com/maps?cid=1495215016860760537&hl=en&z=15&output=embed"
+              class="w-full h-full min-h-[340px] border-0" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <div class="p-4 sm:p-5 bg-white border-t border-cream-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5 text-sm text-spice-900">
+              <i data-lucide="navigation-2" class="w-5 h-5 text-saffron-600 shrink-0"></i>
+              <span class="font-medium">Need turn-by-turn GPS navigation to our doorstep?</span>
+            </div>
+            <a href="https://maps.google.com/maps?cid=1495215016860760537" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-sm font-semibold shadow transition-all">
+              <i data-lucide="map" class="w-4 h-4"></i>
+              <span>Get Directions</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       MODULE 9: FOOTER
+       ===================================================================== -->
+  <footer class="bg-spice-900 text-cream-200 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        
+        <!-- Brand Summary -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-saffron-600 flex items-center justify-center text-white">
+              <i data-lucide="flame" class="w-5 h-5"></i>
+            </div>
+            <span class="font-serif text-xl font-bold text-white">Hotel Sai Krupa</span>
+          </div>
+          <p class="text-sm text-cream-200/75 leading-relaxed">
+            Serving wholesome, hygienic, and authentic pure vegetarian delicacies crafted with love and traditional Indian spices.
+          </p>
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-forest-600/25 border border-forest-500/40 text-emerald-300 text-xs font-semibold">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            <span>100% Pure Vegetarian Certified Kitchen</span>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm text-cream-200/80">
+            <li><a href="#home" class="hover:text-saffron-400 transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-saffron-400 transition-colors">About Our Heritage</a></li>
+            <li><a href="#menu" class="hover:text-saffron-400 transition-colors">Pure Veg Food Menu</a></li>
+            <li><a href="#gallery" class="hover:text-saffron-400 transition-colors">Photo Gallery</a></li>
+            <li><a href="#reviews" class="hover:text-saffron-400 transition-colors">Customer Reviews</a></li>
+          </ul>
+        </div>
+
+
+
+        <!-- Hours & Direct Action -->
+        <div class="space-y-4">
+          <h4 class="font-bold text-white text-sm uppercase tracking-wider">Dining Hours</h4>
+          <p class="text-sm text-cream-200/80">Daily: 7:00 AM – 12:00 AM</p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="https://www.instagram.com/hotelsaikrupa_pure_veg?bqrl=MTJhOXM4amRpeWRlbA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-saffron-600 flex items-center justify-center text-white transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true">
+                <rect width="18" height="18" x="3" y="3" rx="5" ry="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+            <a href="https://maps.google.com/maps?cid=1495215016860760537" target="_blank" rel="noopener noreferrer" aria-label="Google Maps" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-saffron-600 flex items-center justify-center text-white transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+            </a>
+            <a href="tel:+917780068001" aria-label="Call Hotel Sai Krupa at +91 7780068001" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-saffron-600 flex items-center justify-center text-white transition-colors">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream-200/60">
+        <p>© <span id="current-year"></span> Hotel Sai Krupa Pure Veg. All Rights Reserved.</p>
+        <p>Designed By Tushar Pichad & Tejas Rahane</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       FLOATING WHATSAPP WIDGET & MESSAGE BUILDER MODAL
+       ===================================================================== -->
+  <div class="fixed bottom-3 right-3 sm:bottom-5 sm:right-5 z-40 flex flex-col items-end gap-3 max-w-[calc(100vw-1.5rem)]">
+    <!-- Expandable Mini Quick-Enquiry Box -->
+    <div id="wa-widget-box" class="hidden w-[calc(100vw-2.5rem)] sm:w-80 bg-white rounded-3xl shadow-2xl border border-cream-200 overflow-hidden">
+      <div class="bg-forest-700 text-white p-4 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center">
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="font-bold text-sm">Hotel Sai Krupa Pure Veg</p>
+            <p class="text-[11px] text-emerald-200">Typically replies within minutes</p>
+          </div>
+        </div>
+        <button onclick="toggleWaWidget()" aria-label="Close WhatsApp widget" class="p-1 rounded-lg hover:bg-white/10">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-4 bg-cream-50 space-y-3">
+        <div class="bg-white p-3 rounded-2xl rounded-tl-none border border-cream-200 text-xs text-spice-900 shadow-sm">
+          Namaste! 🙏 How can we assist you today? Select a quick option or type your message below:
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <button onclick="setWaPreset('I would like to book a family table for today.')" class="text-[11px] px-2.5 py-1 rounded-full bg-cream-200/80 hover:bg-saffron-500 hover:text-white text-spice-900 font-medium transition-colors">Book a Table</button>
+          <button onclick="setWaPreset('Please share today\'s Special Thali & Parcel menu.')" class="text-[11px] px-2.5 py-1 rounded-full bg-cream-200/80 hover:bg-saffron-500 hover:text-white text-spice-900 font-medium transition-colors">Thali / Parcel</button>
+          <button onclick="setWaPreset('We are a group traveling and want to pre-order food.')" class="text-[11px] px-2.5 py-1 rounded-full bg-cream-200/80 hover:bg-saffron-500 hover:text-white text-spice-900 font-medium transition-colors">Group Order</button>
+        </div>
+        <textarea id="wa-custom-msg" rows="2" class="w-full p-2.5 rounded-xl bg-white border border-cream-200 text-xs text-spice-900 focus:outline-none focus:ring-2 focus:ring-forest-600" placeholder="Type your enquiry here...">Hello Hotel Sai Krupa Pure Veg! I would like to enquire about food / table reservation.</textarea>
+        <button onclick="sendWhatsAppFromWidget()" class="w-full py-2.5 rounded-xl bg-forest-600 hover:bg-forest-700 text-white text-xs font-bold flex items-center justify-center gap-2 shadow transition-all">
+          <i data-lucide="send" class="w-3.5 h-3.5"></i>
+          <span>Start WhatsApp Chat</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Floating Trigger Button -->
+    <button onclick="toggleWaWidget()" aria-label="Chat on WhatsApp" class="group inline-flex items-center gap-2 px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-lg bg-forest-600 hover:bg-forest-700 text-white shadow-lg shadow-forest-700/25 transition-all hover:scale-[1.02]">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 shrink-0" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span class="font-semibold text-xs sm:text-sm whitespace-nowrap">WhatsApp Chat</span>
+    </button>
+  </div>
+
+  <!-- =====================================================================
+       GALLERY LIGHTBOX MODAL
+       ===================================================================== -->
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox(event)">
+    <div class="relative max-w-4xl w-full bg-spice-900 rounded-3xl overflow-hidden border border-white/15 shadow-2xl" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" aria-label="Close Preview" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/60 hover:bg-saffron-600 text-white flex items-center justify-center transition-colors">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Gallery Preview" class="w-full max-h-[75vh] object-contain bg-black" />
+      <div class="p-5 flex items-center justify-between text-white">
+        <div>
+          <span id="lightbox-cat" class="text-xs font-bold uppercase tracking-wider text-saffron-400">Category</span>
+          <h3 id="lightbox-title" class="font-serif text-lg font-bold mt-0.5">Title</h3>
+        </div>
+        <button onclick="closeLightbox()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODULAR FUTURE EXPANSION PREVIEW MODAL: LODGING & RESIDENCY
+       Demonstrates plug-and-play Room Types, Tariff & Availability Checker
+       ===================================================================== -->
+  <div id="lodging-modal" class="hidden fixed inset-0 z-50 bg-spice-900/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto" onclick="closeLodgingModal(event)">
+    <div class="relative max-w-3xl w-full bg-cream-50 rounded-3xl overflow-hidden border border-cream-200 shadow-2xl my-8" onclick="event.stopPropagation()">
+      
+      <!-- Modal Top Banner -->
+      <div class="bg-gradient-to-r from-spice-900 to-spice-800 text-white p-6 sm:p-7 flex items-start justify-between">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-saffron-500/20 border border-saffron-400/30 text-saffron-300 text-xs font-bold mb-2">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span>Future Expansion Module • Plug-and-Play Architecture</span>
+          </div>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold">Sai Krupa Lodging & Residency</h3>
+          <p class="text-xs sm:text-sm text-cream-200/80 mt-1">Clean, serene family rooms launching soon right above our restaurant.</p>
+        </div>
+        <button onclick="closeLodgingModal()" aria-label="Close Lodging Preview" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Modal Content: Simulated Room Availability & Tariff Preview -->
+      <div class="p-6 sm:p-7 space-y-6">
+        
+        <!-- Interactive Availability Simulator -->
+        <div class="p-4 rounded-2xl bg-white border border-cream-200 grid grid-cols-1 sm:grid-cols-3 gap-3 items-end">
+          <div>
+            <label class="block text-xs font-bold text-stone-600 mb-1">Check-In Date (Preview)</label>
+            <input type="date" id="lodging-checkin" class="w-full px-3 py-2 rounded-xl border border-cream-200 text-sm text-spice-900" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-stone-600 mb-1">Guests</label>
+            <select id="lodging-guests" class="w-full px-3 py-2 rounded-xl border border-cream-200 text-sm text-spice-900">
+              <option>2 Adults</option>
+              <option>2 Adults, 1 Child</option>
+              <option>4 Adults (Family Suite)</option>
+            </select>
+          </div>
+          <button onclick="simulateRoomCheck()" class="w-full py-2.5 px-4 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white text-sm font-semibold transition-all">
+            Check Demo Availability
+          </button>
+        </div>
+
+        <div id="lodging-status-msg" class="hidden p-3.5 rounded-xl bg-forest-600/10 border border-forest-600/25 text-forest-800 text-xs font-semibold flex items-center gap-2">
+          <i data-lucide="check-circle" class="w-4 h-4 text-forest-600 shrink-0"></i>
+          <span id="lodging-status-text"></span>
+        </div>
+
+        <!-- Room Cards Preview -->
+        <div id="lodging-rooms-list" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Populated from modular APP_DATA.lodgingPreview -->
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-cream-200">
+          <p class="text-xs text-stone-500">Want to pre-enquire for upcoming group stays?</p>
+          <button onclick="openWhatsAppChat('Hello Hotel Sai Krupa! I would like to enquire about upcoming Lodging / Room bookings.')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-forest-600 hover:bg-forest-700 text-white text-xs font-bold">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Pre-Enquire on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODULAR APPLICATION DATA & LOGIC
+       Structured cleanly so future modules (Lodging, Online Ordering, CMS)
+       can plug into APP_CONFIG & APP_DATA with zero refactoring.
+       ===================================================================== -->
+  <script>
+    /**
+     * Centralized Configuration & Feature Flags
+     * Toggle `enableLodgingModule` to `true` when client activates Lodging.
+     */
+    const APP_CONFIG = {
+      restaurantName: "Hotel Sai Krupa Pure Veg",
+      whatsappNumber: "917780068001",
+      googleMapsUrl: "https://maps.google.com/maps?cid=1495215016860760537",
+      currency: "₹",
+      features: {
+        enableLodgingPreview: true,
+        enableWhatsAppQuickOrder: true
+      }
+    };
+
+    /**
+     * Modular Data Layer: Menu, Gallery, and Future Lodging Schema
+     */
+    const APP_DATA = {
+      menuCategories: [
+        "All",
+        "Chinese Appetizers",
+        "Dal Khazana",
+        "Indian Rice",
+        "Naan Items",
+        "Indian Bread",
+        "Parathas",
+        "South Indian",
+        "Desserts",
+        "Soft Drinks",
+        "Ice Cream",
+        "Indian Main Course - Paneer",
+        "Burger",
+        "Pasta",
+        "Pizza",
+        "Cafe Sizzler",
+        "Mocktails",
+        "Sizzler",
+        "Continental Soup",
+        "Soup & Salad",
+        "Indian Shorba",
+        "Indian Main Course - Veg",
+        "Appetizers",
+        "Sandwich",
+        "Maharashtrian Food",
+        "Hot Beverages",
+        "Cold Beverages",
+        "Shakes",
+        "Juices",
+        "Fresh Juice",
+        "Asian Rice & Noodles",
+        "Salad/Raita",
+        "Special Rumali Khakras",
+        "Asian Main Course"
+      ],
+      menuItems: [
+        {
+          id: 1,
+          name: "Soyabeen Chilly",
+          category: "Chinese Appetizers",
+          price: 229,
+          tag: ""
+        },
+        {
+          id: 2,
+          name: "Veg Crispy",
+          category: "Chinese Appetizers",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 3,
+          name: "Veg Manchuriyan",
+          category: "Chinese Appetizers",
+          price: 259,
+          tag: ""
+        },
+        {
+          id: 4,
+          name: "Baby Corn Mushroom Sld & Pepper",
+          category: "Chinese Appetizers",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 5,
+          name: "Stir Fried Veg",
+          category: "Chinese Appetizers",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 6,
+          name: "Honey Chilli Potato",
+          category: "Chinese Appetizers",
+          price: 259,
+          tag: ""
+        },
+        {
+          id: 7,
+          name: "Chilli Potato",
+          category: "Chinese Appetizers",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 8,
+          name: "Stir Fried Mushroom Chilli",
+          category: "Chinese Appetizers",
+          price: 290,
+          tag: ""
+        },
+        {
+          id: 9,
+          name: "Veg 65",
+          category: "Chinese Appetizers",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 10,
+          name: "Kung Pao Veg",
+          category: "Chinese Appetizers",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 11,
+          name: "Baby Corn Chilli",
+          category: "Chinese Appetizers",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 12,
+          name: "Corn Sld & Pepper",
+          category: "Chinese Appetizers",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 13,
+          name: "Crispy Corn",
+          category: "Chinese Appetizers",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 14,
+          name: "Veg Spring Roll",
+          category: "Chinese Appetizers",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 15,
+          name: "Paneer 65",
+          category: "Chinese Appetizers",
+          price: 310,
+          tag: ""
+        },
+        {
+          id: 16,
+          name: "Paneer Chilli",
+          category: "Chinese Appetizers",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 17,
+          name: "Paneer Crispy",
+          category: "Chinese Appetizers",
+          price: 300,
+          tag: ""
+        },
+        {
+          id: 18,
+          name: "Paneer Manch Uriyan",
+          category: "Chinese Appetizers",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 19,
+          name: "Paneer Hot Garlic",
+          category: "Chinese Appetizers",
+          price: 310,
+          tag: ""
+        },
+        {
+          id: 20,
+          name: "Paneer Sathey",
+          category: "Chinese Appetizers",
+          price: 339,
+          tag: ""
+        },
+        {
+          id: 21,
+          name: "Kung Pao Paneer",
+          category: "Chinese Appetizers",
+          price: 300,
+          tag: ""
+        },
+
+        {
+          id: 35,
+          name: "Paneer Tempura",
+          category: "Chinese Appetizers",
+          price: 339,
+          tag: ""
+        },
+        {
+          id: 22,
+          name: "Paneer Green Garlic",
+          category: "Chinese Appetizers",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 23,
+          name: "Sambal Paneer",
+          category: "Chinese Appetizers",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 24,
+          name: "Corrian Paneer",
+          category: "Chinese Appetizers",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 25,
+          name: "Tenda Paneer in Black Beans",
+          category: "Chinese Appetizers",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 26,
+          name: "Paneer Oyster Chilly",
+          category: "Chinese Appetizers",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 27,
+          name: "Hong Kong Paneer",
+          category: "Chinese Appetizers",
+          price: 330,
+          tag: ""
+        },
+        {
+          id: 28,
+          name: "Crunchy Paneer",
+          category: "Chinese Appetizers",
+          price: 330,
+          tag: ""
+        },
+        {
+          id: 29,
+          name: "Thai Roasted Garlic Paneer",
+          category: "Chinese Appetizers",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 30,
+          name: "Paneer BBQ Paper",
+          category: "Chinese Appetizers",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 31,
+          name: "Honey Chilli Paneer",
+          category: "Chinese Appetizers",
+          price: 339,
+          tag: ""
+        },
+        {
+          id: 32,
+          name: "Paneer Schezwan Dry",
+          category: "Chinese Appetizers",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 33,
+          name: "Chef Special Paneer",
+          category: "Chinese Appetizers",
+          price: 399,
+          tag: ""
+        },
+        {
+          id: 34,
+          name: "Sai Krupa Special Combo",
+          category: "Chinese Appetizers",
+          price: 499,
+          tag: ""
+        },
+
+        
+      
+        {
+          id: 36,
+          name: "Dal Fry",
+          category: "Dal Khazana",
+          price: 169,
+          tag: ""
+        },
+        {
+          id: 37,
+          name: "Dal Tadka",
+          category: "Dal Khazana",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 38,
+          name: "Dal Kolhapuri",
+          category: "Dal Khazana",
+          price: 189,
+          tag: ""
+        },
+        {
+          id: 39,
+          name: "Lasoon Dal Palak",
+          category: "Dal Khazana",
+          price: 189,
+          tag: ""
+        },
+        {
+          id: 40,
+          name: "Dal Bukhara",
+          category: "Dal Khazana",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 41,
+          name: "Dal Makhani",
+          category: "Dal Khazana",
+          price: 229,
+          tag: ""
+        },
+        {
+          id: 42,
+          name: "Dal Panchratna",
+          category: "Dal Khazana",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 43,
+          name: "Dal Wati",
+          category: "Dal Khazana",
+          price: 99,
+          tag: ""
+        },
+        {
+          id: 44,
+          name: "Plain Naan",
+          category: "Naan Items",
+          price: 60,
+          tag: ""
+        },
+        {
+          id: 45,
+          name: "Butter Naan",
+          category: "Naan Items",
+          price: 70,
+          tag: ""
+        },
+        {
+          id: 46,
+          name: "Butter Garlic Naan",
+          category: "Naan Items",
+          price: 99,
+          tag: ""
+        },
+        {
+          id: 47,
+          name: "Cheese Garlic Naan",
+          category: "Naan Items",
+          price: 129,
+          tag: ""
+        },
+        
+        {
+          id: 49,
+          name: "Butter Kulcha",
+          category: "Naan Items",
+          price: 89,
+          tag: ""
+        },
+        {
+          id: 50,
+          name: "Stuff Kulcha",
+          category: "Naan Items",
+          price: 129,
+          tag: ""
+        },
+        {
+          id: 51,
+          name: "Onion Kulcha",
+          category: "Naan Items",
+          price: 79,
+          tag: ""
+        },
+        {
+          id: 48,
+          name: "Masala kulcha",
+          category: "Naan Items",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 52,
+          name: "Steamed Rice (Half / Full)",
+          category: "Indian Rice",
+          price: "110/160",
+          tag: ""
+        },
+        {
+          id: 53,
+          name: "Jeera Rice (Half / Full)",
+          category: "Indian Rice",
+          price: "120/180",
+          tag: ""
+        },
+        {
+          id: 54,
+          name: "Khushka Rice",
+          category: "Indian Rice",
+          price: 189,
+          tag: ""
+        },
+        {
+          id: 55,
+          name: "Veg Pulao (Sweet)",
+          category: "Indian Rice",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 56,
+          name: "Tawa Pulao",
+          category: "Indian Rice",
+          price: 269,
+          tag: ""
+        },
+        {
+          id: 57,
+          name: "Green Peas Pulao",
+          category: "Indian Rice",
+          price: 239,
+          tag: ""
+        },
+        {
+          id: 58,
+          name: "Dal Khichdi",
+          category: "Indian Rice",
+          price: 239,
+          tag: ""
+        },
+        {
+          id: 59,
+          name: "Dal Khichdi Tadka",
+          category: "Indian Rice",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 60,
+          name: "Veg Dum Biryani",
+          category: "Indian Rice",
+          price: 339,
+          tag: ""
+        },
+        {
+          id: 61,
+          name: "Veg Hydrabadi Biryani",
+          category: "Indian Rice",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 62,
+          name: "Paneer Dum Biryani",
+          category: "Indian Rice",
+          price: 379,
+          tag: ""
+        },
+        {
+          id: 63,
+          name: "Paneer Pulao",
+          category: "Indian Rice",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 64,
+          name: "Veg Nababi Biryani",
+          category: "Indian Rice",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 65,
+          name: "Veg Lakhani Biryani",
+          category: "Indian Rice",
+          price: 379,
+          tag: ""
+        },
+        {
+          id: 66,
+          name: "Mushroom Biryani",
+          category: "Indian Rice",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 67,
+          name: "Paneer Nababi Biryani",
+          category: "Indian Rice",
+          price: 399,
+          tag: ""
+        },
+        {
+          id: 68,
+          name: "Paneer Tikka Biryani",
+          category: "Indian Rice",
+          price: 359,
+          tag: ""
+        },
+        {
+          id: 69,
+          name: "Chocolate Sizzling Brownie",
+          category: "Desserts",
+          price: 369,
+          tag: ""
+        },
+        {
+          id: 70,
+          name: "Gulab Jamun",
+          category: "Desserts",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 71,
+          name: "Hot Gulab Jamun with - vanilla Ice Cream",
+          category: "Desserts",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 72,
+          name: "Rasgulla",
+          category: "Desserts",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 73,
+          name: "Angur Rabadi",
+          category: "Desserts",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 74,
+          name: "Plain Rabdi",
+          category: "Desserts",
+          price: 139,
+          tag: ""
+        },
+        {
+          id: 75,
+          name: "Rabdi with Gulab Jamun",
+          category: "Desserts",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 76,
+          name: "Shahi Tukda",
+          category: "Desserts",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 77,
+          name: "Vanilla Ice Cream",
+          category: "Ice Cream",
+          price: 99,
+          tag: ""
+        },
+        {
+          id: 78,
+          name: "Mango Ice Cream",
+          category: "Ice Cream",
+          price: 129,
+          tag: ""
+        },
+        {
+          id: 79,
+          name: "Strawberry Ice Cream",
+          category: "Ice Cream",
+          price: 139,
+          tag: ""
+        },
+        {
+          id: 80,
+          name: "Chocolate Ice Cream",
+          category: "Ice Cream",
+          price: 139,
+          tag: ""
+        },
+        {
+          id: 81,
+          name: "Butter Scotch Ice Cream",
+          category: "Ice Cream",
+          price: 49,
+          tag: ""
+        },
+        {
+          id: 82,
+          name: "Mix Fruit Ice Cream",
+          category: "Ice Cream",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 83,
+          name: "Mineral Water",
+          category: "Soft Drinks",
+          price: null,
+          tag: ""
+        },
+        {
+          id: 84,
+          name: "Soda",
+          category: "Soft Drinks",
+          price: null,
+          tag: ""
+        },
+        {
+          id: 85,
+          name: "Sprite",
+          category: "Soft Drinks",
+          price: null,
+          tag: ""
+        },
+        {
+          id: 86,
+          name: "Mazaa",
+          category: "Soft Drinks",
+          price: null,
+          tag: ""
+        },
+        {
+          id: 87,
+          name: "Slice",
+          category: "Soft Drinks",
+          price: null,
+          tag: ""
+        },
+        {
+          id: 88,
+          name: "Coca-Cola",
+          category: "Soft Drinks",
+          price: null,
+          tag: ""
+        },
+        {
+          id: 89,
+          name: "Thums Up",
+          category: "Soft Drinks",
+          price: null,
+          tag: ""
+        },
+        {
+          id: 90,
+          name: "Red Bull",
+          category: "Soft Drinks",
+          price: null,
+          tag: ""
+        },
+        {
+          id: 91,
+          name: "Energy Drink",
+          category: "Soft Drinks",
+          price: null,
+          tag: ""
+        },
+        {
+          id: 92,
+          name: "Can Drink",
+          category: "Soft Drinks",
+          price: null,
+          tag: ""
+        },
+        {
+          id: 93,
+          name: "Wheat Roti",
+          category: "Indian Bread",
+          price: 30,
+          tag: ""
+        },
+        {
+          id: 94,
+          name: "Wheat Butter Roti",
+          category: "Indian Bread",
+          price: 40,
+          tag: ""
+        },
+        {
+          id: 95,
+          name: "Maida Roti",
+          category: "Indian Bread",
+          price: 30,
+          tag: ""
+        },
+        {
+          id: 96,
+          name: "Maida Butter Roti",
+          category: "Indian Bread",
+          price: 40,
+          tag: ""
+        },
+        {
+          id: 97,
+          name: "Chapati",
+          category: "Indian Bread",
+          price: 25,
+          tag: ""
+        },
+        {
+          id: 98,
+          name: "Butter Chapati",
+          category: "Indian Bread",
+          price: 30,
+          tag: ""
+        },
+        {
+          id: 99,
+          name: "Ghee Chapati",
+          category: "Indian Bread",
+          price: 35,
+          tag: ""
+        },
+        {
+          id: 100,
+          name: "Sai Krupa Special Bread Basket",
+          category: "Indian Bread",
+          price: 399,
+          tag: ""
+        },
+        {
+          id: 101,
+          name: "Bhakri Bajari / Jawar",
+          category: "Indian Bread",
+          price: 50,
+          tag: ""
+        },
+        {
+          id: 102,
+          name: "Lacha Paratha",
+          category: "Parathas",
+          price: 79,
+          tag: ""
+        },
+        {
+          id: 103,
+          name: "Ajwain Lacha Paratha",
+          category: "Parathas",
+          price: 89,
+          tag: ""
+        },
+        {
+          id: 104,
+          name: "Mix Veg Stuff Paratha",
+          category: "Parathas",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 105,
+          name: "Stuff Paratha",
+          category: "Parathas",
+          price: "149/179",
+          tag: ""
+        },
+        {
+          id: 106,
+          name: "Paneer Cheese Paratha",
+          category: "Parathas",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 107,
+          name: "Cheese Paratha",
+          category: "Parathas",
+          price: 179,
+          tag: ""
+        },
+        
+        {
+          id: 109,
+          name: "Gol Bhaji",
+          category: "South Indian",
+          price: 130,
+          tag: ""
+        },
+        {
+          id: 110,
+          name: "Indori Poha",
+          category: "South Indian",
+          price: 70,
+          tag: ""
+        },
+        {
+          id: 111,
+          name: "Plain Dosa",
+          category: "South Indian",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 112,
+          name: "Masala Dosa",
+          category: "South Indian",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 113,
+          name: "Paper Masala Dosa",
+          category: "South Indian",
+          price: 169,
+          tag: ""
+        },
+        {
+          id: 114,
+          name: "Cheese Masala Dosa",
+          category: "South Indian",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 410,
+          name: "Paneer Masala Dosa",
+          category: "South Indian",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 115,
+          name: "Palak Cheese Dosa",
+          category: "South Indian",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 116,
+          name: "Mysore Sada Dosa",
+          category: "South Indian",
+          price: 169,
+          tag: ""
+        },
+        {
+          id: 117,
+          name: "Maysor Masala Dosa",
+          category: "South Indian",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 118,
+          name: "Schezwan Masala Dosa",
+          category: "South Indian",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 119,
+          name: "Plain Rawa Dosa",
+          category: "South Indian",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 120,
+          name: "Masala Rawa Dosa",
+          category: "South Indian",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 121,
+          name: "Neer Dosa",
+          category: "South Indian",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 122,
+          name: "Onion Masala Uthappa",
+          category: "South Indian",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 123,
+          name: "Onion Uthappa",
+          category: "South Indian",
+          price: 139,
+          tag: ""
+        },
+        {
+          id: 124,
+          name: "Cheese Onion Uthapa",
+          category: "South Indian",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 125,
+          name: "Tomato Uthapa",
+          category: "South Indian",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 126,
+          name: "Masala Uthapa",
+          category: "South Indian",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 127,
+          name: "Family Dosa",
+          category: "South Indian",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 128,
+          name: "Cut Masala Dosa",
+          category: "South Indian",
+          price: 169,
+          tag: ""
+        },
+        {
+          id: 129,
+          name: "Rawa Cheese Dosa",
+          category: "South Indian",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 130,
+          name: "Sai Krupa Special Dosa",
+          category: "South Indian",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 131,
+          name: "Vegetable Uthapa",
+          category: "South Indian",
+          price: 169,
+          tag: ""
+        },
+        {
+          id: 132,
+          name: "Idli Sambar",
+          category: "South Indian",
+          price: 120,
+          tag: ""
+        },
+        {
+          id: 133,
+          name: "Idli Wada Sambar Mix",
+          category: "South Indian",
+          price: 120,
+          tag: ""
+        },
+        {
+          id: 134,
+          name: "Batata Wada Sambar",
+          category: "South Indian",
+          price: 120,
+          tag: ""
+        },
+        {
+          id: 135,
+          name: "Kanda Bhaji",
+          category: "South Indian",
+          price: 129,
+          tag: ""
+        },
+        {
+          id: 136,
+          name: "Paneer Pakoda",
+          category: "South Indian",
+          price: 229,
+          tag: ""
+        },
+        {
+          id: 137,
+          name: "Cheese Pakoda",
+          category: "South Indian",
+          price: 209,
+          tag: ""
+        },
+        
+        {
+          id: 140,
+          name: "Paneer Masala",
+          category: "Indian Main Course - Paneer",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 141,
+          name: "Paneer Butter Masala (Sweet)",
+          category: "Indian Main Course - Paneer",
+          price: 289,
+          tag: ""
+        },
+        {
+          id: 142,
+          name: "Paneer Green Peas Masala",
+          category: "Indian Main Course - Paneer",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 143,
+          name: "Paneerkurchan",
+          category: "Indian Main Course - Paneer",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 144,
+          name: "Paneer Patiyala",
+          category: "Indian Main Course - Paneer",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 145,
+          name: "Paneer Kadhai",
+          category: "Indian Main Course - Paneer",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 146,
+          name: "Paneer Makhanwala (Sweet)",
+          category: "Indian Main Course - Paneer",
+          price: 300,
+          tag: ""
+        },
+        {
+          id: 147,
+          name: "Paneer Lababdar",
+          category: "Indian Main Course - Paneer",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 148,
+          name: "Paneer Kplr",
+          category: "Indian Main Course - Paneer",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 149,
+          name: "Paneer Tikka Masala",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 150,
+          name: "Paneer Bhurji Gravy",
+          category: "Indian Main Course - Paneer",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 151,
+          name: "Paneer Bhurji Dry",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 152,
+          name: "Paneer Kaju Masala",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 153,
+          name: "Paneer Chilli Milli",
+          category: "Indian Main Course - Paneer",
+          price: 300,
+          tag: ""
+        },
+        {
+          id: 154,
+          name: "Paneer Rajwadi",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 155,
+          name: "Paneer Churmura",
+          category: "Indian Main Course - Paneer",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 156,
+          name: "Hahi Paneer (Sweet)",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 157,
+          name: "Paneer Lahori",
+          category: "Indian Main Course - Paneer",
+          price: 300,
+          tag: ""
+        },
+        {
+          id: 158,
+          name: "Amritsari",
+          category: "Indian Main Course - Paneer",
+          price: 330,
+          tag: ""
+        },
+        {
+          id: 159,
+          name: "Veg Egg Curry (Red/Black)",
+          category: "Indian Main Course - Paneer",
+          price: "320/350",
+          tag: ""
+        },
+        {
+          id: 160,
+          name: "Pasanda (Sweet)",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 161,
+          name: "Malai Kofta (Sweet)",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 162,
+          name: "Kaju Paneer Tofani Masala",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 163,
+          name: "Paneer Maharaja",
+          category: "Indian Main Course - Paneer",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 164,
+          name: "Paneer Mumtaj Masala",
+          category: "Indian Main Course - Paneer",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 165,
+          name: "Methi Malai Mutter Paneer",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 166,
+          name: "Paneer Mushroom Masala",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 167,
+          name: "Paneer Cheese Chaska",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 168,
+          name: "Paneer Angara",
+          category: "Indian Main Course - Paneer",
+          price: 379,
+          tag: ""
+        },
+        {
+          id: 169,
+          name: "Paneer Afghani Masala (Sweet)",
+          category: "Indian Main Course - Paneer",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 170,
+          name: "Degi Paneer Masala",
+          category: "Indian Main Course - Paneer",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 171,
+          name: "Paneer Handi",
+          category: "Indian Main Course - Paneer",
+          price: 449,
+          tag: ""
+        },
+        {
+          id: 172,
+          name: "Paneer Lachhedar",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 173,
+          name: "Sai Krupa Special Paneer Dadaj",
+          category: "Indian Main Course - Paneer",
+          price: 399,
+          tag: ""
+        },
+        {
+          id: 174,
+          name: "Paneer Pasanda (Sweet)",
+          category: "Indian Main Course - Paneer",
+          price: 349,
+          tag: ""
+        },
+        
+        {
+          id: 176,
+          name: "Tandoori Potato Cheese Burger",
+          category: "Burger",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 177,
+          name: "Mushroom Spinach Cheese Burger",
+          category: "Burger",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 178,
+          name: "Veg Grilled Cheese Burger",
+          category: "Burger",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 179,
+          name: "Veg Burger",
+          category: "Burger",
+          price: 110,
+          tag: ""
+        },
+        {
+          id: 180,
+          name: "Cottage Cheese Burger",
+          category: "Burger",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 181,
+          name: "Alfredo Pasta",
+          category: "Pasta",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 182,
+          name: "Basil Garlic Vegetable Pasta",
+          category: "Pasta",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 183,
+          name: "Arrabbiata Pasta",
+          category: "Pasta",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 184,
+          name: "Mac & Cheese Pasta",
+          category: "Pasta",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 185,
+          name: "Mushroom Garlic Pasta",
+          category: "Pasta",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 186,
+          name: "Pesto Sauce Pasta",
+          category: "Pasta",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 187,
+          name: "Mix Sauce Pasta",
+          category: "Pasta",
+          price: 289,
+          tag: ""
+        },
+        {
+          id: 188,
+          name: "Aglio - Olio Pasta",
+          category: "Pasta",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 189,
+          name: "Spaghetti Pasta",
+          category: "Pasta",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 190,
+          name: "Pesto Purple Pasta",
+          category: "Pasta",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 191,
+          name: "Thin Crust Pizza",
+          category: "Pizza",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 192,
+          name: "Vegetable Farmhouse Pizza",
+          category: "Pizza",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 193,
+          name: "Double Don Cheese Pizza",
+          category: "Pizza",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 194,
+          name: "Peri Peri Paneer Pizza",
+          category: "Pizza",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 195,
+          name: "BBQ Paneer Pizza",
+          category: "Pizza",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 196,
+          name: "Bombay Pizza",
+          category: "Pizza",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 197,
+          name: "Mushroom Harissa Saus Pizza",
+          category: "Pizza",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 198,
+          name: "Margherita Pizza",
+          category: "Pizza",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 199,
+          name: "Sai Krupa Special Pizza",
+          category: "Pizza",
+          price: 399,
+          tag: ""
+        },
+        {
+          id: 200,
+          name: "Veg Mexican Petti Sizzler",
+          category: "Cafe Sizzler",
+          price: 369,
+          tag: ""
+        },
+        {
+          id: 201,
+          name: "Paneer Harisha Sizzler",
+          category: "Cafe Sizzler",
+          price: 399,
+          tag: ""
+        },
+        {
+          id: 202,
+          name: "Sai Krupa Special Sizzler",
+          category: "Cafe Sizzler",
+          price: 449,
+          tag: ""
+        },
+        {
+          id: 203,
+          name: "Chemical Locha",
+          category: "Mocktails",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 204,
+          name: "Kiss of Love",
+          category: "Mocktails",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 205,
+          name: "Broken Heart",
+          category: "Mocktails",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 206,
+          name: "Dairy Milk Delight",
+          category: "Mocktails",
+          price: 289,
+          tag: ""
+        },
+        {
+          id: 207,
+          name: "Cool Volcano",
+          category: "Mocktails",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 208,
+          name: "Sweet Heart",
+          category: "Mocktails",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 209,
+          name: "Blue\u2019s Eye",
+          category: "Mocktails",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 210,
+          name: "Blue Moon",
+          category: "Mocktails",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 211,
+          name: "Cranberry Kick",
+          category: "Mocktails",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 212,
+          name: "Peru Delight",
+          category: "Mocktails",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 213,
+          name: "Mango Berry",
+          category: "Mocktails",
+          price: 189,
+          tag: ""
+        },
+        {
+          id: 214,
+          name: "Spicy Guava",
+          category: "Mocktails",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 215,
+          name: "Watermelon Breeze",
+          category: "Mocktails",
+          price: 219,
+          tag: ""
+        },
+        {
+          id: 216,
+          name: "Kiwi Queen",
+          category: "Mocktails",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 217,
+          name: "Cyclist",
+          category: "Mocktails",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 218,
+          name: "Virgin Mojito",
+          category: "Mocktails",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 219,
+          name: "Electric Mojito",
+          category: "Mocktails",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 220,
+          name: "Watermelon Mojito",
+          category: "Mocktails",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 221,
+          name: "Blue Lagoon Mojito",
+          category: "Mocktails",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 222,
+          name: "Cranberry Mojito",
+          category: "Mocktails",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 223,
+          name: "Orange Basil Mojito",
+          category: "Mocktails",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 224,
+          name: "Orange Mojito",
+          category: "Mocktails",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 225,
+          name: "Masala Coke",
+          category: "Mocktails",
+          price: 80,
+          tag: ""
+        },
+        {
+          id: 226,
+          name: "Masala Thums Up",
+          category: "Mocktails",
+          price: 80,
+          tag: ""
+        },
+        {
+          id: 227,
+          name: "Mint Lemonade",
+          category: "Mocktails",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 228,
+          name: "Kala Khatta Lemonade",
+          category: "Mocktails",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 229,
+          name: "Ice Tea Lemon",
+          category: "Mocktails",
+          price: 129,
+          tag: ""
+        },
+        {
+          id: 230,
+          name: "Ice Tea Peach",
+          category: "Mocktails",
+          price: 129,
+          tag: ""
+        },
+        {
+          id: 231,
+          name: "Wild Cat",
+          category: "Mocktails",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 232,
+          name: "Fire & Ice",
+          category: "Mocktails",
+          price: 129,
+          tag: ""
+        },
+        {
+          id: 233,
+          name: "Candy Kiss Martin",
+          category: "Mocktails",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 234,
+          name: "Fresh Lime Soda",
+          category: "Mocktails",
+          price: "99/99/99",
+          tag: ""
+        },
+        {
+          id: 235,
+          name: "Fresh Lime Water",
+          category: "Mocktails",
+          price: "99/99/99",
+          tag: ""
+        },
+        
+        {
+          id: 237,
+          name: "Oriental Sizzler",
+          category: "Sizzler",
+          price: 399,
+          tag: ""
+        },
+        {
+          id: 236,
+          name: "Saslier Sizzler",
+          category: "Sizzler",
+          price: 399,
+          tag: ""
+        },
+        {
+          id: 238,
+          name: "Sai Krupa Special Sizzler",
+          category: "Sizzler",
+          price: 499,
+          tag: ""
+        },
+        {
+          id: 239,
+          name: "Cream of Tomato Soup",
+          category: "Continental Soup",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 240,
+          name: "Cream of Mushroom Soup",
+          category: "Continental Soup",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 241,
+          name: "Cream of Broccoli Soup",
+          category: "Continental Soup",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 242,
+          name: "Veg Manchow Soup",
+          category: "Soup & Salad",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 243,
+          name: "Veg Hot & Sour Soup",
+          category: "Soup & Salad",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 244,
+          name: "Veg Clear Soup",
+          category: "Soup & Salad",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 245,
+          name: "Sweet Corn Soup",
+          category: "Soup & Salad",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 246,
+          name: "Yang Chun Noodle Soup",
+          category: "Soup & Salad",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 247,
+          name: "Lemon Coriander Soup",
+          category: "Soup & Salad",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 248,
+          name: "Malaysian Alaska Soup",
+          category: "Soup & Salad",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 249,
+          name: "Veg Chilly Coriander Soup",
+          category: "Soup & Salad",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 250,
+          name: "Veg Tom Yum Soup",
+          category: "Soup & Salad",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 251,
+          name: "Palak Soup",
+          category: "Soup & Salad",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 252,
+          name: "Tomato Shorba",
+          category: "Indian Shorba",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 253,
+          name: "Dal Shorba",
+          category: "Indian Shorba",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 254,
+          name: "Palak Shorba",
+          category: "Indian Shorba",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 255,
+          name: "Mushroom Shorba",
+          category: "Indian Shorba",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 256,
+          name: "SHEV Bhaji (Red/Black)",
+          category: "Indian Main Course - Veg",
+          price: "199/219",
+          tag: ""
+        },
+        {
+          id: 257,
+          name: "SHEV Bhaji (Doodh/Malai)",
+          category: "Indian Main Course - Veg",
+          price: "239/249",
+          tag: ""
+        },
+        
+        {
+          id: 258,
+          name: "Green Peas Masala (Black/Yellow)",
+          category: "Indian Main Course - Veg",
+          price: "230/249",
+          tag: ""
+        },
+        {
+          id: 259,
+          name: "Lasooni Palak",
+          category: "Indian Main Course - Veg",
+          price: 200,
+          tag: ""
+        },
+        {
+          id: 260,
+          name: "Akha Masoor Masala",
+          category: "Indian Main Course - Veg",
+          price: 210,
+          tag: ""
+        },
+        {
+          id: 261,
+          name: "Aloo Gobhi Masala",
+          category: "Indian Main Course - Veg",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 262,
+          name: "Bhindi Do Pyaza",
+          category: "Indian Main Course - Veg",
+          price: 270,
+          tag: ""
+        },
+        {
+          id: 263,
+          name: "Chhole Masala (Red/Black)",
+          category: "Indian Main Course - Veg",
+          price: "230/249",
+          tag: ""
+        },
+        {
+          id: 264,
+          name: "Aloo Mutter Masala (Black/Yellow)",
+          category: "Indian Main Course - Veg",
+          price: "239/249",
+          tag: ""
+        },
+        {
+          id: 265,
+          name: "Veg Kolhapuri",
+          category: "Indian Main Course - Veg",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 266,
+          name: "Tawa Mix Veg",
+          category: "Indian Main Course - Veg",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 267,
+          name: "Mix Veg",
+          category: "Indian Main Course - Veg",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 268,
+          name: "Sabz Lababdar (Sweet)",
+          category: "Indian Main Course - Veg",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 269,
+          name: "Veg Jalfrezi",
+          category: "Indian Main Course - Veg",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 270,
+          name: "Veg Hyderabadi",
+          category: "Indian Main Course - Veg",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 271,
+          name: "Veg Makhanwala (Sweet)",
+          category: "Indian Main Course - Veg",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 272,
+          name: "Veg Maratha",
+          category: "Indian Main Course - Veg",
+          price: 269,
+          tag: ""
+        },
+        {
+          id: 273,
+          name: "Veg Bhuna",
+          category: "Indian Main Course - Veg",
+          price: 249,
+          tag: ""
+        },
+      
+        {
+          id: 275,
+          name: "Veg Koliwada",
+          category: "Indian Main Course - Veg",
+          price: 259,
+          tag: ""
+        },
+        {
+          id: 276,
+          name: "Veg Rajyastani",
+          category: "Indian Main Course - Veg",
+          price: 259,
+          tag: ""
+        },
+        {
+          id: 277,
+          name: "Dum Aloo Punjabi",
+          category: "Indian Main Course - Veg",
+          price: 280,
+          tag: ""
+        },
+        {
+          id: 278,
+          name: "Veg Patiyala",
+          category: "Indian Main Course - Veg",
+          price: 290,
+          tag: ""
+        },
+        {
+          id: 279,
+          name: "Paneer Mamtaaz Tikka",
+          category: "Indian Main Course - Veg",
+          price: 330,
+          tag: ""
+        },
+        {
+          id: 280,
+          name: "Paneer Sesmi Tikka",
+          category: "Indian Main Course - Veg",
+          price: 320,
+          tag: ""
+        },
+        {
+          id: 281,
+          name: "Paneer Dadas Kabab",
+          category: "Indian Main Course - Veg",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 282,
+          name: "Veg Chilli Mutter Kabab",
+          category: "Indian Main Course - Veg",
+          price: 330,
+          tag: ""
+        },
+        {
+          id: 283,
+          name: "Paneer Cheese Garlic Tikka",
+          category: "Indian Main Course - Veg",
+          price: 330,
+          tag: ""
+        },
+        {
+          id: 284,
+          name: "Tandoori Baby Corn",
+          category: "Indian Main Course - Veg",
+          price: 280,
+          tag: ""
+        },
+        {
+          id: 285,
+          name: "Paneer Mastani Kabab",
+          category: "Indian Main Course - Veg",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 286,
+          name: "Paneer Maharaja Tikka",
+          category: "Indian Main Course - Veg",
+          price: 330,
+          tag: ""
+        },
+        {
+          id: 287,
+          name: "Paneer Reshmi Tikka",
+          category: "Indian Main Course - Veg",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 288,
+          name: "Paneer Achari Tikka",
+          category: "Indian Main Course - Veg",
+          price: 330,
+          tag: ""
+        },
+        {
+          id: 289,
+          name: "Corn Seekh Kabab (Sweet)",
+          category: "Indian Main Course - Veg",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 290,
+          name: "Moti Seekh Kabab",
+          category: "Indian Main Course - Veg",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 408,
+          name: "Sai Krupa Special Veg Platter",
+          category: "Indian Main Course - Veg",
+          price: 749,
+          tag: ""
+        },
+        {
+          id: 409,
+          name: "Sai Krupa Special Paneer Platter",
+          category: "Indian Main Course - Veg",
+          price: 1049,
+          tag: ""
+        },
+        {
+          id: 291,
+          name: "French Fries (Salt / Peri Peri / Cheese)",
+          category: "Appetizers",
+          price: "139/149/169",
+          tag: ""
+        },
+        {
+          id: 292,
+          name: "Garlic Bread",
+          category: "Appetizers",
+          price: 169,
+          tag: ""
+        },
+        {
+          id: 293,
+          name: "Cheese Garlic Bread",
+          category: "Appetizers",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 294,
+          name: "Cheese Chilly Toast",
+          category: "Appetizers",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 295,
+          name: "Cheese Corn Ball",
+          category: "Appetizers",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 296,
+          name: "Potato Veggies",
+          category: "Appetizers",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 297,
+          name: "Paneer BBQ",
+          category: "Appetizers",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 298,
+          name: "Mushroom Cigar Roll",
+          category: "Appetizers",
+          price: 319,
+          tag: ""
+        },
+        {
+          id: 299,
+          name: "Cheese Cigar Roll",
+          category: "Appetizers",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 300,
+          name: "Paneer Popcorn",
+          category: "Appetizers",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 301,
+          name: "Crispy Paneer Stick",
+          category: "Appetizers",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 302,
+          name: "Butter Stick Paneer",
+          category: "Appetizers",
+          price: 300,
+          tag: ""
+        },
+        {
+          id: 303,
+          name: "MAGGI (Plain / Masala / Cheese)",
+          category: "Appetizers",
+          price: "99/119/149",
+          tag: ""
+        },
+        {
+          id: 304,
+          name: "Salad Sandwich",
+          category: "Sandwich",
+          price: 119,
+          tag: ""
+        },
+        {
+          id: 305,
+          name: "Chocolate Sandwich",
+          category: "Sandwich",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 306,
+          name: "Veg Club Sandwich",
+          category: "Sandwich",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 307,
+          name: "Cheese Corn Sandwich",
+          category: "Sandwich",
+          price: 169,
+          tag: ""
+        },
+        {
+          id: 308,
+          name: "Creamy Cheese Sandwich",
+          category: "Sandwich",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 309,
+          name: "Paneer Cheese Peri Peri Sandwich",
+          category: "Sandwich",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 310,
+          name: "Crispy Chilly Potato Sandwich",
+          category: "Sandwich",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 311,
+          name: "Vegetable Cheese Grilled Sandwich",
+          category: "Sandwich",
+          price: 179,
+          tag: ""
+        },
+        
+        {
+          id: 313,
+          name: "Veg Grilled Sandwich",
+          category: "Sandwich",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 312,
+          name: "Chef Special PaneerSandwich",
+          category: "Sandwich",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 314,
+          name: "Mirchi Techa",
+          category: "Maharashtrian Food",
+          price: 99,
+          tag: ""
+        },
+        {
+          id: 315,
+          name: "Shengdana Chatni",
+          category: "Maharashtrian Food",
+          price: 120,
+          tag: ""
+        },
+        {
+          id: 316,
+          name: "Besan Pithla",
+          category: "Maharashtrian Food",
+          price: 230,
+          tag: ""
+        },
+        {
+          id: 317,
+          name: "Dahi Pakoda",
+          category: "Maharashtrian Food",
+          price: 239,
+          tag: ""
+        },
+        {
+          id: 318,
+          name: "Matki Masala",
+          category: "Maharashtrian Food",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 319,
+          name: "Bhindi Fry",
+          category: "Maharashtrian Food",
+          price: 239,
+          tag: ""
+        },
+        {
+          id: 320,
+          name: "Soyabeen Masala",
+          category: "Maharashtrian Food",
+          price: 239,
+          tag: ""
+        },
+        {
+          id: 321,
+          name: "Sheuga Masala",
+          category: "Maharashtrian Food",
+          price: 239,
+          tag: ""
+        },
+        {
+          id: 322,
+          name: "Wangi Masala",
+          category: "Maharashtrian Food",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 323,
+          name: "Akha Masoor Masala",
+          category: "Maharashtrian Food",
+          price: 239,
+          tag: ""
+        },
+        {
+          id: 324,
+          name: "Aloo Jeera",
+          category: "Maharashtrian Food",
+          price: 209,
+          tag: ""
+        },
+        {
+          id: 325,
+          name: "Sheuga Handi",
+          category: "Maharashtrian Food",
+          price: 269,
+          tag: ""
+        },
+        {
+          id: 326,
+          name: "Lasooni Methi Shengdana",
+          category: "Maharashtrian Food",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 327,
+          name: "Kotamber Wadi",
+          category: "Maharashtrian Food",
+          price: 179,
+          tag: ""
+        },
+        {
+          id: 328,
+          name: "Aloo Mutter Chutney",
+          category: "Maharashtrian Food",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 329,
+          name: "Dal Pani",
+          category: "Maharashtrian Food",
+          price: 79,
+          tag: ""
+        },
+        {
+          id: 330,
+          name: "Zirka",
+          category: "Maharashtrian Food",
+          price: 170,
+          tag: ""
+        },
+        {
+          id: 331,
+          name: "Tea",
+          category: "Hot Beverages",
+          price: 30,
+          tag: ""
+        },
+        {
+          id: 332,
+          name: "Black Tea",
+          category: "Hot Beverages",
+          price: 35,
+          tag: ""
+        },
+        {
+          id: 333,
+          name: "Lemon Tea",
+          category: "Hot Beverages",
+          price: 35,
+          tag: ""
+        },
+        {
+          id: 334,
+          name: "Masala Tea",
+          category: "Hot Beverages",
+          price: 40,
+          tag: ""
+        },
+        {
+          id: 335,
+          name: "Green Tea",
+          category: "Hot Beverages",
+          price: 40,
+          tag: ""
+        },
+        {
+          id: 336,
+          name: "Hot Milk",
+          category: "Hot Beverages",
+          price: 99,
+          tag: ""
+        },
+        {
+          id: 337,
+          name: "Masala Hot Milk",
+          category: "Hot Beverages",
+          price: 120,
+          tag: ""
+        },
+        {
+          id: 338,
+          name: "Black Coffee",
+          category: "Hot Beverages",
+          price: 30,
+          tag: ""
+        },
+        {
+          id: 339,
+          name: "Coffee",
+          category: "Hot Beverages",
+          price: 50,
+          tag: ""
+        },
+        {
+          id: 340,
+          name: "Plain Butter Milk",
+          category: "Cold Beverages",
+          price: 79,
+          tag: ""
+        },
+        {
+          id: 341,
+          name: "Masala Butter Milk",
+          category: "Cold Beverages",
+          price: 89,
+          tag: ""
+        },
+        {
+          id: 342,
+          name: "Sweet Lassi",
+          category: "Cold Beverages",
+          price: 99,
+          tag: ""
+        },
+        
+        {
+          id: 344,
+          name: "Sweet Lassi with Vanilla Ice Cream",
+          category: "Cold Beverages",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 345,
+          name: "Mango Lassi",
+          category: "Cold Beverages",
+          price: 99,
+          tag: ""
+        },
+        {
+          id: 343,
+          name: "Mix Fruit Lassi",
+          category: "Cold Beverages",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 346,
+          name: "Classic Chocolate",
+          category: "Shakes",
+          price: 259,
+          tag: ""
+        },
+        {
+          id: 347,
+          name: "Virjin Pinacolada",
+          category: "Shakes",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 348,
+          name: "Nice & Naughty",
+          category: "Shakes",
+          price: 239,
+          tag: ""
+        },
+        {
+          id: 349,
+          name: "Mango Fantasy",
+          category: "Shakes",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 350,
+          name: "Nutrela Milk Shake",
+          category: "Shakes",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 351,
+          name: "Peanut Butter Shake",
+          category: "Shakes",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 352,
+          name: "Pineapple Shake",
+          category: "Shakes",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 353,
+          name: "Mango Shake",
+          category: "Shakes",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 354,
+          name: "Pineapple Strawberry Shake",
+          category: "Shakes",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 355,
+          name: "Blueberry Shake",
+          category: "Shakes",
+          price: 239,
+          tag: ""
+        },
+        {
+          id: 356,
+          name: "Kulfi Shake",
+          category: "Shakes",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 357,
+          name: "Kit-Kat Shake",
+          category: "Shakes",
+          price: 239,
+          tag: ""
+        },
+        {
+          id: 358,
+          name: "Orero Shake",
+          category: "Shakes",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 359,
+          name: "Brownie Shake",
+          category: "Shakes",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 360,
+          name: "Sai Krupa Special Version 1.0",
+          category: "Shakes",
+          price: 300,
+          tag: ""
+        },
+        {
+          id: 361,
+          name: "Sai Krupa Special Version 2.0",
+          category: "Shakes",
+          price: 300,
+          tag: ""
+        },
+        {
+          id: 362,
+          name: "Pineapple Juice",
+          category: "Juices",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 363,
+          name: "Mango Juice",
+          category: "Juices",
+          price: 139,
+          tag: ""
+        },
+        {
+          id: 364,
+          name: "Orange Juice",
+          category: "Juices",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 365,
+          name: "Apple Juice",
+          category: "Juices",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 366,
+          name: "Cranberry Juice",
+          category: "Juices",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 367,
+          name: "Mix Juice",
+          category: "Juices",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 368,
+          name: "Guava Juice",
+          category: "Juices",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 369,
+          name: "Watermelon Juice",
+          category: "Fresh Juice",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 370,
+          name: "Orange Juice",
+          category: "Fresh Juice",
+          price: 199,
+          tag: ""
+        },
+        {
+          id: 371,
+          name: "Veg Fried Rice",
+          category: "Asian Rice & Noodles",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 372,
+          name: "Veg Schezwan Fried Rice",
+          category: "Asian Rice & Noodles",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 373,
+          name: "Veg Triple Rice",
+          category: "Asian Rice & Noodles",
+          price: 349,
+          tag: ""
+        },
+        {
+          id: 374,
+          name: "Veg Chilly Garlic Rice",
+          category: "Asian Rice & Noodles",
+          price: 259,
+          tag: ""
+        },
+        {
+          id: 375,
+          name: "Veg Manchurian Fried Rice",
+          category: "Asian Rice & Noodles",
+          price: 269,
+          tag: ""
+        },
+        {
+          id: 376,
+          name: "Veg Chopper Rice",
+          category: "Asian Rice & Noodles",
+          price: 259,
+          tag: ""
+        },
+        {
+          id: 377,
+          name: "Veg Thai Fried Rice",
+          category: "Asian Rice & Noodles",
+          price: 269,
+          tag: ""
+        },
+        {
+          id: 378,
+          name: "Veg Brunt Garlic Rice",
+          category: "Asian Rice & Noodles",
+          price: 259,
+          tag: ""
+        },
+        {
+          id: 379,
+          name: "Veg Thai Fried Rice (Red/Green)",
+          category: "Asian Rice & Noodles",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 380,
+          name: "Paneer Fried Rice",
+          category: "Asian Rice & Noodles",
+          price: 289,
+          tag: ""
+        },
+        {
+          id: 381,
+          name: "Paneer Schezwan Fried Rice",
+          category: "Asian Rice & Noodles",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 382,
+          name: "Veg Hakka Noodles",
+          category: "Asian Rice & Noodles",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 383,
+          name: "Veg Schezwan Noodles",
+          category: "Asian Rice & Noodles",
+          price: 269,
+          tag: ""
+        },
+        {
+          id: 384,
+          name: "Veg Triple Noodles",
+          category: "Asian Rice & Noodles",
+          price: 339,
+          tag: ""
+        },
+        {
+          id: 385,
+          name: "Veg Hong Kong Noodles",
+          category: "Asian Rice & Noodles",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 386,
+          name: "Veg Brunt Garlic Noodles",
+          category: "Asian Rice & Noodles",
+          price: 289,
+          tag: ""
+        },
+        {
+          id: 387,
+          name: "Veg Chilly Garlic Noodles",
+          category: "Asian Rice & Noodles",
+          price: 269,
+          tag: ""
+        },
+        {
+          id: 388,
+          name: "Green Salad",
+          category: "Salad/Raita",
+          price: 99,
+          tag: ""
+        },
+        {
+          id: 389,
+          name: "Greek Salad",
+          category: "Salad/Raita",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 390,
+          name: "Russian Salad",
+          category: "Salad/Raita",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 391,
+          name: "Caesar Salad",
+          category: "Salad/Raita",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 392,
+          name: "Mix Veg Raita",
+          category: "Salad/Raita",
+          price: 139,
+          tag: ""
+        },
+        {
+          id: 393,
+          name: "Pineapple Raita",
+          category: "Salad/Raita",
+          price: 159,
+          tag: ""
+        },
+        {
+          id: 394,
+          name: "Bundi Raita",
+          category: "Salad/Raita",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 395,
+          name: "Mix Fruit Raita",
+          category: "Salad/Raita",
+          price: 149,
+          tag: ""
+        },
+        {
+          id: 396,
+          name: "Plain Curd",
+          category: "Salad/Raita",
+          price: 99,
+          tag: ""
+        },
+        {
+          id: 397,
+          name: "RUMALI KHAKHRA (PLAIN / BUTTER / GHEE / CHEESE)",
+          category: "Special Rumali Khakras",
+          price: "230/249/259/269",
+          tag: ""
+        },
+        {
+          id: 398,
+          name: "Plain Rumali Roti (Ghee / Butter)",
+          category: "Special Rumali Khakras",
+          price: "130/149",
+          tag: ""
+        },
+        {
+          id: 399,
+          name: "Khakra Rumali Masala",
+          category: "Special Rumali Khakras",
+          price: 249,
+          tag: ""
+        },
+        {
+          id: 400,
+          name: "Veg Manchuriyan Gravy",
+          category: "Asian Main Course",
+          price: 279,
+          tag: ""
+        },
+        {
+          id: 401,
+          name: "Veg American Chopsy",
+          category: "Asian Main Course",
+          price: 269,
+          tag: ""
+        },
+        {
+          id: 402,
+          name: "Paneer Manchurian Gravy",
+          category: "Asian Main Course",
+          price: 330,
+          tag: ""
+        },
+        {
+          id: 403,
+          name: "Paneer Chilli Gravy",
+          category: "Asian Main Course",
+          price: 330,
+          tag: ""
+        },
+        {
+          id: 404,
+          name: "Mushroom Chilli Gravy",
+          category: "Asian Main Course",
+          price: 299,
+          tag: ""
+        },
+        {
+          id: 405,
+          name: "Veg Thai Curry (Red/Green)",
+          category: "Asian Main Course",
+          price: "320/350",
+          tag: ""
+        },
+        {
+          id: 406,
+          name: "Tendov Paneer In Black Bean Sauce",
+          category: "Asian Main Course",
+          price: 310,
+          tag: ""
+        },
+        {
+          id: 407,
+          name: "Paneer In Oyesler Sauce",
+          category: "Asian Main Course",
+          price: 330,
+          tag: ""
+        }
+      ],
+      galleryItems: [
+        {
+          id: 1,
+          title: "Signature Circle Seating Facade",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/01-ambiance.jpg"
+        },
+        {
+          id: 2,
+          title: "Warm Family Dining Hall",
+          category: "Interior",
+          image: "assets/images/gallery/interior/02-interior.jpg"
+        },
+        {
+          id: 3,
+          title: "Decorative Vegetable Carving",
+          category: "Food",
+          image: "assets/images/gallery/food/03-food.jpg"
+        },
+        {
+          id: 4,
+          title: "Restaurant Exterior Signage",
+          category: "Exterior",
+          image: "assets/images/gallery/ambiance/04-ambiance.jpg"
+        },
+        {
+          id: 5,
+          title: "Decorative Vegetable Carving",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/05-ambiance.jpg"
+        },
+        
+        {
+          id: 6,
+          title: "Grilled Special with Sauce",
+          category: "Food",
+          image: "assets/images/gallery/food/06-food.jpg"
+        },
+        {
+          id: 7,
+          title: "Restaurant Exterior in Night",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/07-ambiance.jpg"
+        },
+      
+        {
+          id: 9,
+          title: "Illuminated Sai Krupa Sign",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/09-ambiance.jpg"
+        },
+        {
+          id: 10,
+          title: "Modern Counter Area",
+          category: "Interior",
+          image: "assets/images/gallery/interior/10-interior.jpg"
+        },
+        {
+          id: 11,
+          title: "Arched Dining Seating",
+          category: "Interior",
+          image: "assets/images/gallery/interior/11-interior.jpg"
+        },
+        {
+          id: 12,
+          title: "Coco Palm Entrance Sign",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/12-ambiance.jpg"
+        },
+        {
+          id: 13,
+          title: "Architectural Dining Pavilion",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/13-ambiance.jpg"
+        },
+        {
+          id: 14,
+          title: "Circular Seating Exterior",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/14-ambiance.jpg"
+        },
+        {
+          id: 15,
+          title: "Coco Palm & Decorative Mask",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/15-ambiance.jpg"
+        },
+        {
+          id: 16,
+          title: "Elegant Ceiling & Dining Hall",
+          category: "Interior",
+          image: "assets/images/gallery/interior/16-interior.jpg"
+        },
+        {
+          id: 17,
+          title: "Coco Palm Outdoor Architecture",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/17-ambiance.jpg"
+        },
+        {
+          id: 18,
+          title: "Red Rose Vegetable Carving",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/18-ambiance.jpg"
+        },
+        {
+          id: 19,
+          title: "Hotel Front in Evening Light",
+          category: "Exterior",
+          image: "assets/images/gallery/exterior/02-exterior.jpg"
+        },
+        {
+          id: 20,
+          title: "Illuminated Sai Krupa Road Sign",
+          category: "Exterior",
+          image: "assets/images/gallery/exterior/03-exterior.jpg"
+        },
+        {
+          id: 21,
+          title: "Exterior Dining Entrance",
+          category: "Exterior",
+          image: "assets/images/gallery/exterior/04-exterior.jpg"
+        },
+        {
+          id: 22,
+          title: "Barrel Seating at Hotel Sai Krupa",
+          category: "Ambiance",
+          image: "assets/images/gallery/ambiance/22-ambiance.jpg"
+        }
+
+        
+      ],
+      lodgingPreview: [
+        {
+          id: "rm-deluxe-non-ac",
+          name: "Deluxe Family Room (Non-AC)",
+          tariff: 1499,
+          capacity: "Up to 3 Guests",
+          amenities: ["King Bed", "Attached Clean Bath", "24/7 Hot Water", "Room Service"]
+        },
+        {
+          id: "rm-executive-ac",
+          name: "Executive Suite (AC)",
+          tariff: 2199,
+          capacity: "Up to 4 Guests",
+          amenities: ["Air Conditioned", "Smart LED TV", "Complimentary Breakfast", "Free Parking"]
+        }
+      ]
+    };
+
+    // State Variables
+    let activeMenuCategory = "All";
+    let menuSearchQuery = "";
+    let showAllMenuItems = false;
+    let activeGalleryFilter = "All";
+    let showAllGalleryPhotos = false;
+
+    // Initialize Application on DOM Ready
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+      
+      // Set default date in Lodging modal preview
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const dateInput = document.getElementById("lodging-checkin");
+      if (dateInput) dateInput.valueAsDate = tomorrow;
+
+      renderMenuCategories();
+      renderMenuItems();
+      renderGalleryItems();
+      renderLodgingPreview();
+      setupEventListeners();
+      lucide.createIcons();
+    });
+
+    // Event Listeners Setup
+    function setupEventListeners() {
+      // Mobile Drawer Toggle
+      const mobileBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      mobileBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Close the mobile drawer when tapping/clicking outside the header
+      document.addEventListener("click", (event) => {
+        if (
+          !mobileMenu.classList.contains("hidden") &&
+          !mobileMenu.contains(event.target) &&
+          !mobileBtn.contains(event.target)
+        ) {
+          mobileMenu.classList.add("hidden");
+        }
+      });
+
+      // Keep the drawer state in sync when switching to desktop navigation
+      window.addEventListener("resize", () => {
+        if (window.innerWidth >= 1024) {
+          mobileMenu.classList.add("hidden");
+        }
+      });
+
+      // Close mobile drawer when clicking any link
+      document.querySelectorAll(".mobile-nav-link").forEach(link => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+        });
+      });
+
+      // Menu Search Input
+      document.getElementById("menu-search").addEventListener("input", (e) => {
+        menuSearchQuery = e.target.value.trim().toLowerCase();
+        showAllMenuItems = false;
+        renderMenuItems();
+      });
+
+      document.getElementById("menu-see-all").addEventListener("click", () => {
+        showAllMenuItems = true;
+        renderMenuItems();
+      });
+
+      // Gallery Filter Buttons
+      document.querySelectorAll(".gallery-filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".gallery-filter-btn").forEach(b => {
+            b.classList.remove("bg-saffron-600", "text-white");
+            b.classList.add("bg-cream-100", "text-spice-900");
+          });
+          btn.classList.remove("bg-cream-100", "text-spice-900");
+          btn.classList.add("bg-saffron-600", "text-white");
+          activeGalleryFilter = btn.getAttribute("data-filter");
+          showAllGalleryPhotos = activeGalleryFilter !== "All";
+          renderGalleryItems();
+        });
+      });
+      document.getElementById("gallery-see-all").addEventListener("click", () => {
+        showAllGalleryPhotos = true;
+        renderGalleryItems();
+        document.getElementById("gallery-see-all-wrap").classList.add("hidden");
+      });
+    }
+
+    // Render Category Filter Tabs
+    function renderMenuCategories() {
+      const container = document.getElementById("menu-categories");
+      container.innerHTML = APP_DATA.menuCategories.map(cat => {
+        const isActive = cat === activeMenuCategory;
+        const classes = isActive
+          ? "bg-saffron-600 text-white shadow-md shadow-saffron-600/20"
+          : "bg-white text-spice-900 border border-cream-200 hover:bg-cream-100";
+        return `
+          <button onclick="selectMenuCategory('${cat}')" class="shrink-0 snap-start whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${classes}">
+            ${cat}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectMenuCategory(category) {
+      activeMenuCategory = category;
+      showAllMenuItems = false;
+      renderMenuCategories();
+      renderMenuItems();
+    }
+
+    function selectCategoryFromFooter(category) {
+      activeMenuCategory = category;
+      renderMenuCategories();
+      renderMenuItems();
+    }
+
+    function resetMenuFilters() {
+      activeMenuCategory = "All";
+      showAllMenuItems = false;
+      menuSearchQuery = "";
+      document.getElementById("menu-search").value = "";
+      renderMenuCategories();
+      renderMenuItems();
+    }
+
+    // Render Filtered Menu Items
+    function renderMenuItems() {
+      const grid = document.getElementById("menu-grid");
+      const emptyState = document.getElementById("menu-empty");
+      const seeAllWrap = document.getElementById("menu-see-all-wrap");
+
+      let filtered = APP_DATA.menuItems.filter(item => {
+        const matchesCat = activeMenuCategory === "All" || item.category === activeMenuCategory;
+        const matchesSearch =
+          item.name.toLowerCase().includes(menuSearchQuery) ||
+          item.category.toLowerCase().includes(menuSearchQuery);
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        lucide.createIcons();
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      if (!showAllMenuItems) {
+        filtered = filtered.slice(0, 9);
+        seeAllWrap.classList.toggle("hidden", APP_DATA.menuItems.filter(item =>
+          (activeMenuCategory === "All" || item.category === activeMenuCategory) &&
+          (item.name.toLowerCase().includes(menuSearchQuery) ||
+           item.category.toLowerCase().includes(menuSearchQuery))
+        ).length <= 9);
+      } else {
+        seeAllWrap.classList.add("hidden");
+      }
+
+      grid.innerHTML = filtered.map(item => `
+        <div class="bg-white rounded-3xl p-6 border border-cream-200 hover:border-saffron-500/50 shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="veg-badge-icon" title="100% Pure Vegetarian"></span>
+                <span class="text-[11px] font-semibold text-stone-500 uppercase tracking-wide">${item.category}</span>
+              </div>
+              ${item.tag ? `<span class="px-2.5 py-0.5 rounded-full bg-saffron-500/15 text-saffron-700 text-[11px] font-bold">${item.tag}</span>` : ""}
+            </div>
+            
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="font-serif text-lg font-bold text-spice-900 leading-snug">${item.name}</h3>
+              ${item.price === null ? "" : `<span class="font-bold text-lg text-forest-700 shrink-0">${APP_CONFIG.currency}${item.price}</span>`}
+            </div>
+
+          </div>
+
+          <div class="pt-3 border-t border-cream-100 flex items-center justify-between">
+            <span class="text-[11px] text-stone-400">Freshly Prepared</span>
+            <button onclick="openWhatsAppChat('Hello Hotel Sai Krupa Pure Veg! I would like to enquire / order: ${item.name.replace(/'/g, "\\'")}${item.price === null ? "." : " (₹" + item.price + ")."}')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-600/10 hover:bg-forest-600 text-forest-700 hover:text-white text-xs font-bold transition-all">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+              <span>Quick Enquire</span>
+            </button>
+          </div>
+        </div>
+      `).join("");
+
+      lucide.createIcons();
+    }
+
+    // Render Gallery Grid
+    function renderGalleryItems() {
+      const grid = document.getElementById("gallery-grid");
+      let filtered = APP_DATA.galleryItems.filter(item =>
+        activeGalleryFilter === "All" || item.category === activeGalleryFilter
+      );
+      const seeAllWrap = document.getElementById("gallery-see-all-wrap");
+
+      if (activeGalleryFilter === "All" && !showAllGalleryPhotos) {
+        const featuredIds = [1, 2, 3, 6, 19, 10, 21, 12, 17];
+        filtered = featuredIds.map(id => APP_DATA.galleryItems.find(item => item.id === id)).filter(Boolean);
+        seeAllWrap.classList.remove("hidden");
+      } else {
+        seeAllWrap.classList.add("hidden");
+      }
+
+      grid.innerHTML = filtered.map(item => `
+        <div onclick="openLightbox('${item.image}', '${item.title.replace(/'/g, "\\'")}', '${item.category}')" class="group relative rounded-3xl overflow-hidden bg-cream-200 aspect-[4/3] cursor-pointer shadow-sm hover:shadow-xl transition-all">
+          <img 
+            src="${item.image}" 
+            onerror="this.src='https://placehold.co/800x600/FAF5EB/2C1810?text=${encodeURIComponent(item.title)}'"
+            alt="${item.title}" 
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-spice-900/80 via-spice-900/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-white">
+            <div>
+              <span class="px-2.5 py-0.5 rounded-full bg-saffron-600 text-[10px] font-bold uppercase tracking-wider">${item.category}</span>
+              <h3 class="font-serif text-base sm:text-lg font-bold mt-1">${item.title}</h3>
+            </div>
+            <div class="w-9 h-9 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center group-hover:bg-saffron-600 transition-colors">
+              <i data-lucide="maximize-2" class="w-4 h-4"></i>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      lucide.createIcons();
+    }
+
+    // Lightbox Controls
+    function openLightbox(src, title, category) {
+      document.getElementById("lightbox-img").src = src;
+      document.getElementById("lightbox-title").textContent = title;
+      document.getElementById("lightbox-cat").textContent = category;
+      document.getElementById("lightbox-modal").classList.remove("hidden");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox-modal").classList.add("hidden");
+    }
+
+    const menuPhotoPages = [
+      "assets/images/menu/menu-cover.jpg",
+      "assets/images/menu/menu-1.jpg",
+      "assets/images/menu/menu-2.jpg",
+      "assets/images/menu/menu-3.jpg",
+      "assets/images/menu/menu-4.jpg",
+      "assets/images/menu/menu-5.jpg",
+      "assets/images/menu/menu-7.jpg",
+      "assets/images/menu/menu-8.jpg",
+      "assets/images/menu/menu-9.jpg",
+      "assets/images/menu/menu-10.jpg",
+      "assets/images/menu/menu-11.jpg",
+      "assets/images/menu/menu-12.jpg",
+      "assets/images/menu/menu-13.jpg",
+      "assets/images/menu/menu-14.jpg",
+      "assets/images/menu/menu-15.jpg",
+      "assets/images/menu/menu-16.jpg",
+      "assets/images/menu/menu-17.jpg",
+      "assets/images/menu/menu-18.jpg"
+    ];
+    let activeMenuPhotoIndex = 0;
+
+    function openMenuPhotos() {
+      activeMenuPhotoIndex = 0;
+      updateMenuPhoto();
+      document.getElementById("menu-photo-modal").classList.remove("hidden");
+      lucide.createIcons();
+    }
+
+    function closeMenuPhotos() {
+      document.getElementById("menu-photo-modal").classList.add("hidden");
+    }
+
+    function changeMenuPhoto(direction) {
+      activeMenuPhotoIndex = (activeMenuPhotoIndex + direction + menuPhotoPages.length) % menuPhotoPages.length;
+      updateMenuPhoto();
+    }
+
+    function updateMenuPhoto() {
+      document.getElementById("menu-photo-image").src = menuPhotoPages[activeMenuPhotoIndex];
+      document.getElementById("menu-photo-count").textContent = `${activeMenuPhotoIndex + 1} / ${menuPhotoPages.length}`;
+    }
+
+    // Lodging Future Expansion Modal Controls
+    function renderLodgingPreview() {
+      const container = document.getElementById("lodging-rooms-list");
+      container.innerHTML = APP_DATA.lodgingPreview.map(room => `
+        <div class="p-5 rounded-2xl bg-white border border-cream-200 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-saffron-600">${room.capacity}</span>
+              <span class="px-2 py-0.5 rounded-md bg-cream-100 text-spice-900 text-[11px] font-semibold">Upcoming</span>
+            </div>
+            <h4 class="font-serif text-lg font-bold text-spice-900 mt-1">${room.name}</h4>
+            <p class="text-xl font-bold text-forest-700 mt-1">₹${room.tariff} <span class="text-xs font-normal text-stone-500">/ night (est.)</span></p>
+            <ul class="mt-3 space-y-1.5">
+              ${room.amenities.map(a => `<li class="text-xs text-stone-600 flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-saffron-500"></span>${a}</li>`).join("")}
+            </ul>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function openLodgingModal() {
+      document.getElementById("mobile-menu").classList.add("hidden");
+      document.getElementById("lodging-modal").classList.remove("hidden");
+      lucide.createIcons();
+    }
+
+    function closeLodgingModal() {
+      document.getElementById("lodging-modal").classList.add("hidden");
+    }
+
+    function simulateRoomCheck() {
+      const dateVal = document.getElementById("lodging-checkin").value || "selected date";
+      const guestsVal = document.getElementById("lodging-guests").value;
+      const statusBox = document.getElementById("lodging-status-msg");
+      const statusText = document.getElementById("lodging-status-text");
+      
+      statusText.textContent = `Demo Ready: 2 Deluxe & 2 Executive rooms configured for ${guestsVal} on ${dateVal}. Online booking activates upon Lodging launch!`;
+      statusBox.classList.remove("hidden");
+      lucide.createIcons();
+    }
+
+    // WhatsApp Integration Helpers
+    function toggleWaWidget() {
+      const box = document.getElementById("wa-widget-box");
+      box.classList.toggle("hidden");
+      lucide.createIcons();
+    }
+
+    function setWaPreset(text) {
+      document.getElementById("wa-custom-msg").value = `Hello Hotel Sai Krupa Pure Veg! ${text}`;
+    }
+
+    function sendWhatsAppFromWidget() {
+      const msg = document.getElementById("wa-custom-msg").value.trim() || "Hello Hotel Sai Krupa Pure Veg!";
+      openWhatsAppChat(msg);
+    }
+
+    function openWhatsAppChat(message) {
+      const encoded = encodeURIComponent(message);
+      const url = `https://wa.me/${APP_CONFIG.whatsappNumber}?text=${encoded}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+  </script>
+</body>
+</html>
