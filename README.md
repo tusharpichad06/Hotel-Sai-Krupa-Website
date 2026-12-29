@@ -370,3 +370,6 @@ The project was prepared for the repository:
 ```text
 https://github.com/tusharpichad06/Hotel-Sai-Krupa-Website
 ```
+
+
+Deployed on Vercel.com
